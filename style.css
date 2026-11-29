@@ -1,18 +1,116 @@
 :root {
-    --primary-color: #204F40;
-    --primary-dark: #183D32;
-
-    --accent-color: #AD7654;
-
-    --background-color: #F5F3EE;
-    --card-color: #FFFFFF;
-    --beige-color: #E5DED1;
-
-    --text-color: #202925;
-    --secondary-text: #70766F;
-
-    --border-color: #E1DED6;
-
-    --success-color: #43866C;
-    --error-color: #C75D5D;
+  --bg: #f6f4ef; /* page background */
+  --card: #ffffff; /* cards and sidebar */
+  --sand: #e3ddd1; /* soft buttons, tabs, borders */
+  --green: #234e3d; /* main color: buttons, links, login panel */
+  --accent: #b5653b; /* terracotta: doctor names */
+  --accent-dark: #9a4f29; /* darker terracotta, used for small text so it stays readable */
+  --ink: #18221d; /* main text */
+  --muted: #5a665f; /* secondary text */
 }
+
+footer {
+ position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  padding: 18px 28px;
+  background: var(--card);
+  border-top: 1px solid var(--sand);
+  color: var(--muted);
+  font-size: 13px;
+}
+footer b {
+    color: var(--green); 
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    margin-right: 4px; }
+    @media (max-width: 800px)
+    { footer { padding: 16px 18px; }
+}
+
+/*  Login page  */
+
+
+
+
+
+
+
+
+
+/*  signup page  */
+
+
+
+
+
+
+
+
+
+/*  patient dashboard page  */
+
+
+
+
+
+
+
+
+
+/*  Doctors list page  */
+
+
+
+
+
+
+
+
+
+/*  Doctor profile page  */
+
+
+
+
+
+
+
+
+
+/*  Appointments booking page  */
+
+
+
+
+
+
+
+
+
+/*  My appointments page  */
+
+
+
+
+
+
+
+
+
+/*  Doctor dashboard page  */
+
+
+
+
+
+
+
+
+
+/*  Admin dashboard page  */

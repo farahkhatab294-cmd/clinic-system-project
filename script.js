@@ -1,19 +1,100 @@
 //login page
 
-//admin dashboard 
 
 
-//patient dashboard 
 
 
-//doctor dashboard 
 
 
-//doctor list
+
+//signup page
+
+
+
+
+
+
+
+
+//patient dashboard page
+
+
+
+
+
+
+
+
+
+//Doctors list page
+
+
+
+
+
+
+
+
+
+
+//Doctor profile page 
+
+
+
+
+
+
+
+
 
 //doctors profile
 
-// my appointments
 
 
-//appointment booking
+
+
+
+
+
+
+//Appointments booking page
+
+
+
+
+
+
+
+
+
+//My appointments page
+
+
+
+
+
+
+
+
+
+//Doctor dashboard page
+
+
+
+
+
+
+
+
+
+//Admin dashboard page
+
+
+
+
+
+
+
+
+
+
