@@ -1,0 +1,18 @@
+:root {
+    --primary-color: #204F40;
+    --primary-dark: #183D32;
+
+    --accent-color: #AD7654;
+
+    --background-color: #F5F3EE;
+    --card-color: #FFFFFF;
+    --beige-color: #E5DED1;
+
+    --text-color: #202925;
+    --secondary-text: #70766F;
+
+    --border-color: #E1DED6;
+
+    --success-color: #43866C;
+    --error-color: #C75D5D;
+}
