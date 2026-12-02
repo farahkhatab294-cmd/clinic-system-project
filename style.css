@@ -86,7 +86,6 @@ footer b {
     padding: 24px 4% 100px; /* bottom space so the fixed footer doesn't cover the last row */
     font-family: Georgia, "Times New Roman", serif;
 }
-
 .x h1 {
     margin: 0 0 8px;
     font-size: 34px;
@@ -189,7 +188,6 @@ footer b {
     color: var(--card);
 }
 
-/* shown when the search/filter returns 0 doctors (needs a small JS/HTML hook) */
 .empty-state {
     grid-column: 1 / -1;
     padding: 32px 20px;
@@ -200,15 +198,11 @@ footer b {
     font-size: 16px;
     text-align: center;
 }
-
-/* 2 cards per row on tablets */
 @media (min-width: 600px) {
     .lo {
         grid-template-columns: repeat(2, 1fr);
     }
 }
-
-/* 3 cards per row on desktop */
 @media (min-width: 900px) {
     .lo {
         grid-template-columns: repeat(3, 1fr);
@@ -229,9 +223,6 @@ footer b {
         padding: 18px;
     }
 }
-
-
-
 
 /*  Doctor profile page  */
 
@@ -465,7 +456,16 @@ footer b {
   .booking-grid {
     grid-template-columns: 1fr;
   }
-  /*  My appointments page  */
+}
+
+
+
+
+
+
+
+
+/*  My appointments page  */
 
 
 
@@ -485,5 +485,4 @@ footer b {
 
 
 
-/*  Admin dashboard page  */
-}
+ 
