@@ -80,525 +80,50 @@ footer b {
     font-family: Arial, sans-serif;
 }
 
-.x {
-    padding: 30px 4%;
-    margin: auto;
-    max-width: 900px;
-}
-
-.x h1 {
-    font-size: 44px;
-    margin-bottom: 12px;
-}
-
-.pop {
-    color: var(--muted);
-    font-size: 20px;
-    margin-bottom: 28px;
-}
-
-.f {
-    background: var(--card);
-    border: 1px solid var(--sand);
-    border-radius: 22px;
-    padding: 30px;
-    margin-bottom: 30px;
-}
-
-.f label {
-    font-size: 18px;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-
-.f input,
-.f select {
-    width: 100%;
-    padding: 16px;
-    border: 1px solid var(--sand);
-    border-radius: 15px;
-    background: var(--card);
-    color: var(--ink);
-    font-size: 16px;
-    margin-bottom: 22px;
-}
-
-.f select {
-    margin-bottom: 0;
-    cursor: pointer;
-}
-
-#count {
-    margin-bottom: 30px;
-    font-size: 22px;
-}
-
-.lo {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 30px;
-}
-
-.car{
-    background: var(--card);
-    border: 1px solid var(--sand);
-    border-radius: 22px;
-    padding: 30px;
-}
-
-.car h4 {
-    color: var(--green);
-    font-size: 16px;
-    margin-bottom: 15px;
-}
-
-.car h2 {
-    color: var(--accent-dark);
-    font-size: 25px;
-    margin-bottom: 20px;
-}
-
-.car p {
-    color: var(--muted);
-    font-size: 18px;
-    margin-bottom: 25px;
-}
-
-.car button {
-    background: var(--sand);
-    color: var(--green);
-    border: none;
-    padding: 15px 25px;
-    border-radius: 20px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.car button:hover {
-    background: var(--green);
-    color: var(--card);
-}
-
-@media (min-width: 900px) {
-    .x {
-        max-width: 900px;
-        margin: auto;
-    }
-
-    .lo {
-        grid-template-columns: 1fr 1fr;
-        gap: 22px;
-    }
-}
-
-@media (max-width: 500px) {
-    .x h1 {
-        font-size: 38px;
-    }
-
-    .pop {
-        font-size: 18px;
-    }
-
-    .f, .car {
-        padding: 25px;
-    }
-
-    .car h2 {
-        font-size: 25px;
-    }
-}
-
-
-
-
-
-
-/*  Doctor profile page  */
-
-
-
-
-
-
-
-
-
-/*  Appointments booking page  */
-.sidebar {
-  position: fixed;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  width: 230px;
-  padding: 26px 16px 90px;
-  background: var(--card);
-  border-right: 1px solid var(--sand);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.logo {
-  margin: 0 0 6px 8px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 28px;
-  color: var(--green);
-}
-
-.portal-label {
-  margin: 0 0 36px 8px;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.menu {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.menu a,
-.logout {
-  padding: 11px 16px;
-  border-radius: 10px;
-  color: var(--muted);
-  text-decoration: none;
-  font-size: 15px;
-}
-
-.menu a:hover,
-.logout:hover {
-  background: var(--bg);
-}
-
-.menu a.active {
-  background: var(--sand);
-  color: var(--green);
-  font-weight: bold;
-}
-
-.content {
-  margin-left: 230px;
-}
-
-.topbar {
-  display: flex;
-  justify-content: space-between;
-  padding: 22px 30px;
-  background: var(--card);
-  border-bottom: 1px solid var(--sand);
-  color: var(--muted);
-}
-
-.user-name {
-  color: var(--ink);
-  font-weight: bold;
-}
-
-.page-body {
-  padding: 30px 30px 120px;
-}
-
-.page-title {
-  margin: 0 0 8px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 36px;
-  color: var(--ink);
-}
-
-.page-subtitle {
-  margin: 0 0 24px;
-  color: var(--muted);
-}
-
-.card {
-  background: var(--card);
-  border: 1px solid var(--sand);
-  border-radius: 20px;
-  padding: 22px;
-}
-
-.card h3 {
-  margin: 0 0 16px;
-  font-size: 20px;
-}
-
-.filters {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-.field label {
-  display: block;
-  margin-bottom: 8px;
-  font-weight: bold;
-}
-
-.field select {
-  width: 100%;
-  padding: 9px 12px;
-  font-size: 15px;
-  border: 1px solid var(--sand);
-  border-radius: 8px;
-  background: var(--card);
-  color: var(--ink);
-}
-
-.booking-grid {
-  display: grid;
-  grid-template-columns: 1fr 340px;
-  gap: 24px;
-}
-
-.left-col {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.chip {
-  padding: 12px 20px;
-  border: none;
-  border-radius: 12px;
-  background: var(--sand);
-  color: var(--green);
-  font-size: 15px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.chip:hover {
-  background: #d8d0c0;
-}
-
-.chip.selected {
-  background: var(--green);
-  color: #ffffff;
-}
-
-.chip:disabled {
-  opacity: 0.5;
-  text-decoration: line-through;
-  cursor: not-allowed;
-}
-
-.summary {
-  align-self: start;
-}
-
-.summary-doctor {
-  margin: 0 0 4px;
-  font-weight: bold;
-  font-size: 17px;
-}
-
-.summary-place {
-  margin: 0 0 22px;
-  color: var(--muted);
-}
-
-.summary-row {
-  display: flex;
-  justify-content: space-between;
-  padding: 11px 0;
-  border-bottom: 1px solid var(--sand);
-}
-
-.confirm-btn {
-  width: 100%;
-  margin-top: 30px;
-  padding: 15px;
-  border: none;
-  border-radius: 14px;
-  background: var(--green);
-  color: #ffffff;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.confirm-btn:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
-
-@media (max-width: 800px) {
-  .sidebar {
-    position: static;
-    width: 100%;
-    padding: 20px 16px;
-  }
-
-  .content {
-    margin-left: 0;
-  }
-
-  .filters,
-  .booking-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-
-
-
-
-
-
-/*  My appointments page  */
-
-
-
-
-
-
-
-
-
-/*  Doctor dashboard page  */
-
-
-
-
-
-
-
-
-
-/*  Admin dashboard page  */
-:root {
-  --bg: #f6f4ef; /* page background */
-  --card: #ffffff; /* cards and sidebar */
-  --sand: #e3ddd1; /* soft buttons, tabs, borders */
-  --green: #234e3d; /* main color: buttons, links, login panel */
-  --accent: #b5653b; /* terracotta: doctor names */
-  --accent-dark: #9a4f29; /* darker terracotta, used for small text so it stays readable */
-  --ink: #18221d; /* main text */
-  --muted: #5a665f; /* secondary text */
-}
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
-  background: var(--bg);
-  color: var(--ink);
-}
-
-footer {
- position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 6px 24px;
-  padding: 18px 28px;
-  background: var(--card);
-  border-top: 1px solid var(--sand);
-  color: var(--muted);
-  font-size: 13px;
-}
-footer b {
-    color: var(--green); 
+ .x {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 4% 100px; /* bottom space so the fixed footer doesn't cover the last row */
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 15px;
-    margin-right: 4px; }
-    @media (max-width: 800px)
-    { footer { padding: 16px 18px; }
-}
-
-/*  Login page  */
-
-
-
-
-
-
-
-
-
-/*  signup page  */
-
-
-
-
-
-
-
-
-
-/*  patient dashboard page  */
-
-
-
-
-
-
-
-
-
-/*  Doctors list page  */
- body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: Arial, sans-serif;
-}
-
-.x {
-    padding: 40px 5%;
 }
 
 .x h1 {
-    font-size: 52px;
-    margin-bottom: 15px;
+    margin: 0 0 8px;
+    font-size: 34px;
 }
 
 .pop {
+    margin: 0 0 20px;
     color: var(--muted);
-    font-size: 24px;
-    margin-bottom: 35px;
+    font-size: 16px;
 }
 
 .f {
     background: var(--card);
     border: 1px solid var(--sand);
-    border-radius: 25px;
-    padding: 40px;
-    margin-bottom: 35px;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
 }
 
 .f label {
     display: block;
-    font-size: 18px;
+    margin-bottom: 8px;
+    font-size: 15px;
     font-weight: bold;
-    margin-bottom: 15px;
 }
 
 .f input,
 .f select {
     width: 100%;
-    padding: 22px;
+    padding: 12px;
+    margin-bottom: 16px;
     border: 1px solid var(--sand);
-    border-radius: 20px;
+    border-radius: 12px;
     background: var(--card);
     color: var(--ink);
-    font-size: 18px;
-    margin-bottom: 30px;
+    font: inherit;
+    font-size: 15px;
 }
 
 .f select {
@@ -607,50 +132,56 @@ footer b {
 }
 
 #count {
-    margin-bottom: 30px;
-    font-size: 22px;
+    margin: 0 0 20px;
+    font-size: 18px;
 }
 
 .lo {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: 18px;
 }
 
-.car{
+.car {
+    display: flex;
+    flex-direction: column;
     background: var(--card);
     border: 1px solid var(--sand);
-    border-radius: 25px;
-    padding: 40px;
+    border-radius: 20px;
+    padding: 20px;
 }
 
 .car h4 {
+    margin: 0 0 10px;
     color: var(--green);
-    font-size: 18px;
-    margin-bottom: 15px;
+    font-size: 14px;
 }
 
 .car h2 {
+    margin: 0 0 12px;
     color: var(--accent-dark);
-    font-size: 30px;
-    margin-bottom: 25px;
+    font-size: 20px;
 }
 
 .car p {
+    margin: 0 0 18px;
     color: var(--muted);
-    font-size: 22px;
-    margin-bottom: 35px;
+    font-size: 15px;
 }
 
 .car button {
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 12px;
     background: var(--sand);
     color: var(--green);
-    border: none;
-    padding: 22px 35px;
-    border-radius: 20px;
-    font-size: 18px;
+    font: inherit;
+    font-size: 14px;
     font-weight: bold;
     cursor: pointer;
+    transition: background 0.2s, color 0.2s;
 }
 
 .car button:hover {
@@ -658,36 +189,46 @@ footer b {
     color: var(--card);
 }
 
-@media (min-width: 900px) {
-    .x {
-        max-width: 1100px;
-        margin: auto;
-    }
+/* shown when the search/filter returns 0 doctors (needs a small JS/HTML hook) */
+.empty-state {
+    grid-column: 1 / -1;
+    padding: 32px 20px;
+    border: 1px dashed var(--sand);
+    border-radius: 20px;
+    background: var(--card);
+    color: var(--muted);
+    font-size: 16px;
+    text-align: center;
+}
 
+/* 2 cards per row on tablets */
+@media (min-width: 600px) {
     .lo {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 500px) {
+/* 3 cards per row on desktop */
+@media (min-width: 900px) {
+    .lo {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
     .x h1 {
-        font-size: 38px;
+        font-size: 30px;
     }
 
     .pop {
-        font-size: 18px;
+        font-size: 15px;
     }
 
-    .f, .car {
-        padding: 25px;
-    }
-
-    .car h2 {
-        font-size: 25px;
+    .f,
+    .car {
+        padding: 18px;
     }
 }
-
-
 
 
 
@@ -924,16 +465,7 @@ footer b {
   .booking-grid {
     grid-template-columns: 1fr;
   }
-}
-
-
-
-
-
-
-
-
-/*  My appointments page  */
+  /*  My appointments page  */
 
 
 
@@ -954,3 +486,4 @@ footer b {
 
 
 /*  Admin dashboard page  */
+}
