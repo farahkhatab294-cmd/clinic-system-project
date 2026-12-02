@@ -81,45 +81,46 @@ footer b {
 }
 
 .x {
-    padding: 40px 5%;
+    padding: 30px 4%;
+    margin: auto;
+    max-width: 900px;
 }
 
 .x h1 {
-    font-size: 52px;
-    margin-bottom: 15px;
+    font-size: 44px;
+    margin-bottom: 12px;
 }
 
 .pop {
     color: var(--muted);
-    font-size: 24px;
-    margin-bottom: 35px;
+    font-size: 20px;
+    margin-bottom: 28px;
 }
 
 .f {
     background: var(--card);
     border: 1px solid var(--sand);
-    border-radius: 25px;
-    padding: 40px;
-    margin-bottom: 35px;
+    border-radius: 22px;
+    padding: 30px;
+    margin-bottom: 30px;
 }
 
 .f label {
-    display: block;
     font-size: 18px;
     font-weight: bold;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .f input,
 .f select {
     width: 100%;
-    padding: 22px;
+    padding: 16px;
     border: 1px solid var(--sand);
-    border-radius: 20px;
+    border-radius: 15px;
     background: var(--card);
     color: var(--ink);
-    font-size: 18px;
-    margin-bottom: 30px;
+    font-size: 16px;
+    margin-bottom: 22px;
 }
 
 .f select {
@@ -141,35 +142,35 @@ footer b {
 .car{
     background: var(--card);
     border: 1px solid var(--sand);
-    border-radius: 25px;
-    padding: 40px;
+    border-radius: 22px;
+    padding: 30px;
 }
 
 .car h4 {
     color: var(--green);
-    font-size: 18px;
+    font-size: 16px;
     margin-bottom: 15px;
 }
 
 .car h2 {
     color: var(--accent-dark);
-    font-size: 30px;
-    margin-bottom: 25px;
+    font-size: 25px;
+    margin-bottom: 20px;
 }
 
 .car p {
     color: var(--muted);
-    font-size: 22px;
-    margin-bottom: 35px;
+    font-size: 18px;
+    margin-bottom: 25px;
 }
 
 .car button {
     background: var(--sand);
     color: var(--green);
     border: none;
-    padding: 22px 35px;
+    padding: 15px 25px;
     border-radius: 20px;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: bold;
     cursor: pointer;
 }
@@ -181,12 +182,13 @@ footer b {
 
 @media (min-width: 900px) {
     .x {
-        max-width: 1100px;
+        max-width: 900px;
         margin: auto;
     }
 
     .lo {
         grid-template-columns: 1fr 1fr;
+        gap: 22px;
     }
 }
 
