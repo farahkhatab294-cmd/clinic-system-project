@@ -74,9 +74,139 @@ footer b {
 
 
 /*  Doctors list page  */
+ body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Arial, sans-serif;
+}
 
+.x {
+    padding: 40px 5%;
+}
 
+.x h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+}
 
+.pop {
+    color: var(--muted);
+    font-size: 24px;
+    margin-bottom: 35px;
+}
+
+.f {
+    background: var(--card);
+    border: 1px solid var(--sand);
+    border-radius: 25px;
+    padding: 40px;
+    margin-bottom: 35px;
+}
+
+.f label {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.f input,
+.f select {
+    width: 100%;
+    padding: 22px;
+    border: 1px solid var(--sand);
+    border-radius: 20px;
+    background: var(--card);
+    color: var(--ink);
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.f select {
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+#count {
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+.lo {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.car{
+    background: var(--card);
+    border: 1px solid var(--sand);
+    border-radius: 25px;
+    padding: 40px;
+}
+
+.car h4 {
+    color: var(--green);
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.car h2 {
+    color: var(--accent-dark);
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.car p {
+    color: var(--muted);
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+.car button {
+    background: var(--sand);
+    color: var(--green);
+    border: none;
+    padding: 22px 35px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.car button:hover {
+    background: var(--green);
+    color: var(--card);
+}
+
+@media (min-width: 900px) {
+    .x {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .lo {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .x h1 {
+        font-size: 38px;
+    }
+
+    .pop {
+        font-size: 18px;
+    }
+
+    .f, .car {
+        padding: 25px;
+    }
+
+    .car h2 {
+        font-size: 25px;
+    }
+}
 
 
 
