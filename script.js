@@ -25,11 +25,12 @@ const nextWeekday = (k) => {
 const seed = () => ({
   next: 100,
   me: null,
-  docs: [
-    { id: 1, name: "Dr. Sarah Wilson", spec: "Cardiology", exp: 12, fee: 60, room: "Room 204", days: [1, 2, 3, 4, 5], hours: "all", on: 1, bio: "Consultant cardiologist focused on heart health checks and long-term care." },
-    { id: 2, name: "Dr. James Carter", spec: "General medicine", exp: 9, fee: 40, room: "Room 101", days: [1, 2, 3, 4, 5], hours: "all", on: 1, bio: "Family doctor for check-ups, common illnesses and preventive care." },
-    { id: 3, name: "Dr. Emily Chen", spec: "Dermatology", exp: 7, fee: 55, room: "Room 108", days: [1, 3, 5], hours: "all", on: 1, bio: "Treats skin, hair and nail conditions for adults and children." },
-    { id: 4, name: "Dr. Michael Brown", spec: "Orthopedics", exp: 15, fee: 70, room: "Room 305", days: [2, 4], hours: "all", on: 1, bio: "Orthopedic surgeon for joint, bone and sports injuries." },
+     docs: [
+    { id: 1, name: "Dr. Sarah Essam", spec: "Cardiology", exp: 12, fee: 60, room: "Room 204", days: [1, 2, 3, 4, 5], hours: "all", on: 1, bio: "Consultant cardiologist focused on heart health checks and long-term care." },
+    { id: 2, name: "Dr. Diaa Alawady",spec:"General medicine" , exp: 9, fee: 40, room: "Room 101", days: [1, 2, 3, 4, 5], hours: "all", on: 1, bio: "Family doctor for check-ups, common illnesses and preventive care." },
+    { id: 3, name: "Dr. Farah Gamal", spec: "Dermatology", exp: 7, fee: 55, room: "Room 108", days: [1, 3, 5], hours: "all", on: 1, bio: "Treats skin, hair and nail conditions for adults and children." },
+    { id: 4, name: "Dr. Shahd Nehad", spec: "Orthopedics", exp: 6, fee: 70, room: "Room 305", days: [2, 4], hours: "all", on: 1, bio: "Orthopedic surgeon for joint, bone and sports injuries." },
+    { id: 5, name: "Dr. Youssef Hisham", spec: "Neurology", exp: 10, fee: 65, room: "Room 110", days: [1, 2, 3, 4, 5], hours: "all", on: 1, bio: "Neurology specialist focused on brain and nervous system health." },
   ],
   pats: [
     { id: 1, name: "Alex Morgan", email: "alex.morgan@email.com" },
@@ -54,6 +55,19 @@ const seed = () => ({
 
 let db = JSON.parse(localStorage.wc || "null") || seed();
 const save = () => (localStorage.wc = JSON.stringify(db));
+const updates = [
+  { id: 1, name: "Dr. Sarah Essam", spec: "Cardiology", exp: 12 },
+  { id: 2, name: "Dr. Diaa ALawady", spec: "General medicine", exp: 9 },
+  { id: 3, name: "Dr. Farah Gamal", spec: "Dermatology", exp: 7 },
+  { id: 4, name: "Dr. Shahd Nehad", spec: "Orthopedics", exp: 6 },
+];
+updates.forEach((v) => { const d = db.docs.find((x) => Number(x.id) === v.id); if (d) Object.assign(d, v); });
+if (!db.docs.some((d) => d.name === "Dr. Youssef Hisham")) {
+  const id = db.docs.some((d) => Number(d.id) === 5) ? Math.max(...db.docs.map((d) => Number(d.id) || 0)) + 1 : 5;
+  db.docs.push({ id, name: "Dr. Youssef Hisham", spec: "Neurology", exp: 10, fee: 65, room: "Room 110", days: [1, 2, 3, 4, 5], hours: "all", on: 1, bio: "Neurology specialist focused on brain and nervous system health." });
+}
+db.next = Math.max(Number(db.next) || 1, ...db.docs.map((d) => (Number(d.id) || 0) + 1));
+save();
 const doc = (id) => db.docs.find((d) => d.id == id);
 const pat = (id) => db.pats.find((p) => p.id == id);
 
@@ -63,13 +77,7 @@ if (!allowed) location.replace("login-page.html");
 if (allowed && db.me && $("#who")) $("#who").textContent = db.me.name;
 if ($("#logout")) $("#logout").onclick = () => { db.me = null; save(); };
 
-const docCard = (d) => `
-  <div class="card">
-    <span class="tag">${d.spec}</span>
-    <h3 class="dn">${esc(d.name)}</h3>
-    <p class="muted">${d.exp} years of experience</p>
-    <a class="btn s" href="doctor-profile.html?id=${d.id}">View profile</a>
-  </div>`;
+const docCard = (d) => `<div class="car"><h4>${esc(d.spec)}</h4><h2>${esc(d.name)}</h2><p>${d.exp} years of experience</p><button type="button" onclick="location.href='doctor-profile.html?id=${d.id}'">View profile</button></div>`;
 const statusOptions = (cur) => STATUS.map((s) => `<option ${s === cur ? "selected" : ""}>${s}</option>`).join("");
 const pickDoc = () => doc(param("id")) || db.docs.find((x) => x.on) || db.docs[0];
 const byTime = (a, b) => (a.date + a.time).localeCompare(b.date + b.time);
@@ -93,7 +101,7 @@ const pages = {
       const r = e.submitter.dataset.role;
       const p = db.pats.find((x) => x.email === $("#email").value.trim());
       if (r === "patient" && !p) return ($("#err").textContent = "No patient account with that email. Please sign up.");
-      const doctor = doc(1) || db.docs[0] || { id: 1, name: "Dr. Sarah Wilson" };
+      const doctor = doc(1) || db.docs[0] || { id: 1, name: "Dr. Sarah Essam" };
       db.me = r === "patient" ? { role: r, id: p.id, name: p.name }
             : r === "doctor" ? { role: r, id: doctor.id, name: doctor.name }
             : { role: r, id: 0, name: "Jamie Miller" };
@@ -128,7 +136,7 @@ const pages = {
   // doctors list page js
   doctors() {
     const draw = () => {
-      const q = $("#q").value.toLowerCase(), s = $("#spec").value;
+      const q = $("#q").value.toLowerCase().trim(), s = $("#spec").value;
       const list = db.docs.filter((d) => d.on && d.name.toLowerCase().includes(q) && (!s || d.spec === s));
       $("#count").textContent = list.length + " doctor(s) available";
       $("#list").innerHTML = list.map(docCard).join("") || '<p class="muted">No doctors match.</p>';
