@@ -485,4 +485,155 @@ footer b {
 
 
 
- 
+/*  Admin dashboard page  */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.stat b {
+  font-size: 32px;
+  color: var(--green);
+  margin-right: 8px;
+}
+
+.stat span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tabs-box > input[type="radio"] {
+  display: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  padding: 5px;
+  margin-bottom: 18px;
+  background: var(--sand);
+  border-radius: 12px;
+}
+
+.tabs label {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  border-radius: 9px;
+  color: var(--muted);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.panel {
+  display: none;
+}
+
+#a-doc:checked ~ .panels .p-doc,
+#a-app:checked ~ .panels .p-app,
+#a-pat:checked ~ .panels .p-pat {
+  display: block;
+}
+
+#a-doc:checked ~ .tabs label[for="a-doc"],
+#a-app:checked ~ .tabs label[for="a-app"],
+#a-pat:checked ~ .tabs label[for="a-pat"] {
+  background: var(--card);
+  color: var(--green);
+}
+
+.two-cols {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid var(--sand);
+}
+
+th {
+  color: var(--muted);
+  font-size: 13px;
+  background: var(--bg);
+}
+
+td select {
+  padding: 7px 10px;
+  border: 1px solid var(--sand);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 14px;
+}
+
+#docForm .field {
+  margin-bottom: 14px;
+}
+
+#docForm .field input {
+  width: 100%;
+  padding: 9px 12px;
+  font-size: 15px;
+  border: 1px solid var(--sand);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+}
+
+.btn {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 12px;
+  background: var(--green);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn.s {
+  background: var(--sand);
+  color: var(--green);
+  padding: 7px 12px;
+}
+
+.btn.d {
+  background: none;
+  color: var(--accent-dark);
+  padding: 7px 10px;
+}
+
+.btn.w {
+  width: 100%;
+  margin-top: 6px;
+  padding: 13px;
+  font-size: 15px;
+}
+
+@media (max-width: 900px) {
+  .two-cols {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .tabs {
+    flex-wrap: wrap;
+  }
+}
