@@ -1,28 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wellcare+</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Doctor Dashboard | Wellcare+</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="ddash-page" data-page="ddash" data-role="doctor">
+    <div class="ddash-app">
+      <aside class="ddash-aside">
+        <div>
+          <div class="ddash-logo">wellcare+</div>
+          <p class="ddash-portal">DOCTOR PORTAL</p>
+          <nav class="ddash-nav">
+            <a href="doctor-dashboard.html" class="on">Doctor Dashboard</a>
+          </nav>
+        </div>
+        <a class="ddash-out" id="logout" href="login-page.html">Log out</a>
+      </aside>
 
-    <main>
+      <main class="ddash-main">
+        <header class="ddash-header">
+          <span>Doctor Dashboard</span>
+          <b id="who"></b>
+        </header>
 
+        <section class="ddash-section">
+          <div class="ddash-top">
+            <div>
+              <h1>Doctor Dashboard</h1>
+              <p class="ddash-muted">Pick a day to see its appointments.</p>
+            </div>
+            <input type="date" id="day" class="ddash-day-input" />
+          </div>
 
+          <div class="ddash-grid">
+            <div class="ddash-card ddash-stat"><b id="sTotal">0</b>Appointments</div>
+            <div class="ddash-card ddash-stat"><b id="sDone">0</b>Completed visits</div>
+            <div class="ddash-card ddash-stat"><b id="sLeft">0</b>Patients remaining</div>
+          </div>
 
+          <div class="ddash-card">
+            <h3>Schedule</h3>
+            <p class="ddash-muted">Change a status or type a note. It is saved automatically.</p>
+            <div class="ddash-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Patient</th>
+                    <th>Visit type</th>
+                    <th>Status</th>
+                    <th>Notes</th>
+                  </tr>
+                </thead>
+                <tbody id="rows"></tbody>
+              </table>
+            </div>
+          </div>
 
+          <div class="ddash-card">
+            <h3>Your availability</h3>
+            <p class="ddash-muted">Patients can only book the days and hours chosen here.</p>
+            <div class="days">
+              <label><input type="checkbox" value="1" /> Mon</label>
+              <label><input type="checkbox" value="2" /> Tue</label>
+              <label><input type="checkbox" value="3" /> Wed</label>
+              <label><input type="checkbox" value="4" /> Thu</label>
+              <label><input type="checkbox" value="5" /> Fri</label>
+              <label><input type="checkbox" value="6" /> Sat</label>
+              <label><input type="checkbox" value="0" /> Sun</label>
+            </div>
 
+            <label for="hours" class="ddash-hours-label">Hours</label>
+            <select id="hours" class="ddash-hours-select">
+              <option value="all">9:00 AM to 5:00 PM</option>
+              <option value="am">9:00 AM to 1:00 PM</option>
+              <option value="pm">1:00 PM to 5:00 PM</option>
+            </select>
+
+            <button type="button" class="ddash-btn" id="saveAv">Save availability</button>
+          </div>
+        </section>
 
         <footer>
           <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
           <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
           <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
         </footer>
-        
-    </main>
+      </main>
+    </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

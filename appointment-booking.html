@@ -3,23 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Wellcare+</title>
+    <title>Appointment Booking | Wellcare+</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body data-page="booking" data-role="patient">
     <main>
       <div class="layout">
         <aside class="sidebar">
           <div>
-            <h1 class="logo">wellcare+</h1>
+            <div class="logo">wellcare+</div>
             <p class="portal-label">PATIENT PORTAL</p>
 
             <nav class="menu">
               <a href="patient-dashboard.html">Patient Dashboard</a>
               <a href="doctors-list.html">Doctors List</a>
-              <a href="appointment-booking.html" class="active"
-                >Appointment Booking</a
-              >
+              <a href="appointment-booking.html" class="active">Appointment Booking</a>
               <a href="my-appointments.html">My Appointments</a>
             </nav>
           </div>
@@ -27,14 +25,14 @@
           <a href="login-page.html" class="logout" id="logout">Log out</a>
         </aside>
 
-        <section class="content">
+        <div class="content">
           <header class="topbar">
             <span>Appointment Booking</span>
             <span class="user-name" id="who"></span>
           </header>
 
           <div class="page-body">
-            <h2 class="page-title" id="title">Appointment Booking</h2>
+            <h1 class="page-title" id="title">Appointment Booking</h1>
             <p class="page-subtitle">
               Choose a time that works for you. A time with a line through it is
               already booked.
@@ -75,37 +73,24 @@
                 <p class="summary-doctor" id="dname"></p>
                 <p class="summary-place" id="dinfo"></p>
 
-                <div class="summary-row">
-                  <span>Date</span><b id="sDate"></b>
-                </div>
-                <div class="summary-row">
-                  <span>Time</span><b id="sTime"></b>
-                </div>
-                <div class="summary-row">
-                  <span>Patient</span><b id="pname"></b>
-                </div>
-                <div class="summary-row">
-                  <span>Location</span><b id="room"></b>
-                </div>
+                <div class="summary-row"><span>Date</span><b id="sDate"></b></div>
+                <div class="summary-row"><span>Time</span><b id="sTime"></b></div>
+                <div class="summary-row"><span>Patient</span><b id="pname"></b></div>
+                <div class="summary-row"><span>Location</span><b id="room"></b></div>
 
-                <p class="error" id="err"></p>
-                <button class="confirm-btn" id="ok">Confirm appointment</button>
+                <p class="err" id="err"></p>
+                <button class="confirm-btn" id="ok" disabled>Confirm appointment</button>
               </div>
             </div>
           </div>
-        </section>
+
+          <footer>
+            <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
+            <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
+            <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
+          </footer>
+        </div>
       </div>
-      <footer>
-        <span
-          ><b>wellcare+</b> Wellcare Medical Center, 24 Green Street,
-          Downtown</span
-        >
-        <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
-        <span
-          >&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking
-          System</span
-        >
-      </footer>
     </main>
 
     <script src="script.js"></script>

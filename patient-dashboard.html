@@ -1,28 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wellcare+</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Patient Dashboard | Wellcare+</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="pdash-page" data-page="pdash" data-role="patient">
+    <div class="pdash-app">
+      <aside class="pdash-aside">
+        <div>
+          <div class="pdash-logo">wellcare+</div>
+          <p class="pdash-portal">PATIENT PORTAL</p>
+          <nav class="pdash-nav">
+            <a href="patient-dashboard.html" class="on">Patient Dashboard</a>
+            <a href="doctors-list.html">Doctors List</a>
+            <a href="appointment-booking.html">Appointment Booking</a>
+            <a href="my-appointments.html">My Appointments</a>
+          </nav>
+        </div>
+        <a class="pdash-out" id="logout" href="login-page.html">Log out</a>
+      </aside>
 
-    <main>
+      <main class="pdash-main">
+        <header class="pdash-header">
+          <span>Patient Dashboard</span>
+          <b id="who"></b>
+        </header>
 
+        <section class="pdash-section">
+          <div class="pdash-top">
+            <div>
+              <h1>Hello, <span id="name"></span></h1>
+              <p class="pdash-muted">Your next step to feeling better starts here.</p>
+            </div>
+            <a class="pdash-btn" href="doctors-list.html">Find a doctor</a>
+          </div>
 
+          <div class="pdash-card pdash-soft pdash-row">
+            <div>
+              <h3>Keep track of your upcoming visits</h3>
+              <span class="pdash-muted">View, reschedule or cancel your appointments.</span>
+            </div>
+            <a class="pdash-btn" href="my-appointments.html">View appointments</a>
+          </div>
 
+          <div class="pdash-grid">
+            <div class="pdash-card pdash-stat"><b id="nUp">0</b>Upcoming appointments</div>
+            <div class="pdash-card pdash-stat"><b id="nDone">0</b>Completed visits</div>
+          </div>
 
+          <div class="pdash-top">
+            <h3>Doctors for you</h3>
+            <a class="pdash-link" href="doctors-list.html">View all doctors</a>
+          </div>
 
+          <div class="pdash-grid" id="docs"></div>
+        </section>
 
         <footer>
           <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
           <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
           <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
         </footer>
-        
-    </main>
+      </main>
+    </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

@@ -1,28 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wellcare+</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Appointments | Wellcare+</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="mine-page" data-page="mine" data-role="patient">
+    <div class="mine-app">
+      <aside class="mine-aside">
+        <div>
+          <div class="mine-logo">wellcare+</div>
+          <p class="mine-portal">PATIENT PORTAL</p>
+          <nav class="mine-nav">
+            <a href="patient-dashboard.html">Patient Dashboard</a>
+            <a href="doctors-list.html">Doctors List</a>
+            <a href="appointment-booking.html">Appointment Booking</a>
+            <a href="my-appointments.html" class="on">My Appointments</a>
+          </nav>
+        </div>
+        <a class="mine-out" id="logout" href="login-page.html">Log out</a>
+      </aside>
 
-    <main>
+      <main class="mine-main">
+        <header class="mine-header">
+          <span>My Appointments</span>
+          <b id="who"></b>
+        </header>
 
+        <section class="mine-section">
+          <div class="mine-top">
+            <div>
+              <h1>My Appointments</h1>
+              <p class="mine-muted">Manage your visits and make room for better health.</p>
+            </div>
+            <a class="mine-btn" href="appointment-booking.html">Book appointment</a>
+          </div>
 
+          <div class="mine-tabs-box">
+            <input class="mine-pick-input" type="radio" name="t" id="t-up" checked />
+            <input class="mine-pick-input" type="radio" name="t" id="t-done" />
+            <input class="mine-pick-input" type="radio" name="t" id="t-cancel" />
 
+            <div class="mine-tabs">
+              <label for="t-up">Upcoming</label>
+              <label for="t-done">Completed</label>
+              <label for="t-cancel">Cancelled</label>
+            </div>
 
-
+            <div class="mine-panels">
+              <div class="mine-panel p-up" id="p-up"></div>
+              <div class="mine-panel p-done" id="p-done"></div>
+              <div class="mine-panel p-cancel" id="p-cancel"></div>
+            </div>
+          </div>
+        </section>
 
         <footer>
           <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
           <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
           <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
         </footer>
-        
-    </main>
+      </main>
+    </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

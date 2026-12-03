@@ -1,28 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wellcare+</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Doctor Profile | Wellcare+</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dprof-page" data-page="profile" data-role="patient">
+    <div class="dprof-app">
+      <aside class="dprof-aside">
+        <div>
+          <div class="dprof-logo">wellcare+</div>
+          <p class="dprof-portal">PATIENT PORTAL</p>
+          <nav class="dprof-nav">
+            <a href="patient-dashboard.html">Patient Dashboard</a>
+            <a href="doctors-list.html" class="on">Doctors List</a>
+            <a href="appointment-booking.html">Appointment Booking</a>
+            <a href="my-appointments.html">My Appointments</a>
+          </nav>
+        </div>
+        <a class="dprof-out" id="logout" href="login-page.html">Log out</a>
+      </aside>
 
-    <main>
+      <main class="dprof-main">
+        <header class="dprof-header">
+          <span>Doctor Profile</span>
+          <b id="who"></b>
+        </header>
 
+        <section class="dprof-section">
+          <h1>Doctor Profile</h1>
+          <p class="dprof-muted">
+            <a class="dprof-link" href="doctors-list.html">Doctors List</a> /
+            <span id="spec"></span> /
+            <span id="name2"></span>
+          </p>
 
+          <div class="dprof-two">
+            <div>
+              <div class="dprof-card dprof-soft">
+                <div class="dprof-avatar" id="avatar"></div>
+                <h2 id="name"></h2>
+                <p id="bio"></p>
+                <p class="dprof-muted" id="exp"></p>
+              </div>
 
+              <div class="dprof-card">
+                <h3>Where you will visit</h3>
+                <p class="dprof-visit">
+                  Wellcare Medical Center, 24 Green Street, Downtown<br />
+                  Working days: <span id="days"></span>
+                </p>
+              </div>
+            </div>
 
-
+            <div class="dprof-card">
+              <h3>Your next step</h3>
+              <div class="dprof-kv"><span>Visit length</span><b>30 minutes</b></div>
+              <div class="dprof-kv"><span>Fee</span><b id="fee"></b></div>
+              <div class="dprof-kv"><span>Location</span><b id="room"></b></div>
+              <a class="dprof-btn dprof-w" id="book" href="appointment-booking.html">Book an appointment</a>
+            </div>
+          </div>
+        </section>
 
         <footer>
           <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
           <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
           <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
         </footer>
-        
-    </main>
+      </main>
+    </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

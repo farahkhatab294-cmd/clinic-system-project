@@ -1,28 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wellcare+</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login Page | Wellcare+</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="login-page" data-page="login">
+    <div class="login-split">
+      <div class="login-hero">
+        <div class="login-logo">wellcare+</div>
+        <h1>Clinic appointments</h1>
+        <p>Find a doctor and book your next visit.</p>
+      </div>
 
-    <main>
+      <form class="login-form">
+        <h2>Welcome back</h2>
+        <p class="login-muted">Sign in to manage your care in one place.</p>
 
+        <label for="email">Email address</label>
+        <input id="email" type="email" value="alex.morgan@email.com" required />
 
+        <label for="pw">Password</label>
+        <input id="pw" type="password" value="password123" required />
 
+        <p class="login-err" id="err"></p>
 
+        <button class="login-btn login-w" data-role="patient">Sign in as Patient</button>
+        <button class="login-btn login-s login-w" data-role="doctor">Sign in as Doctor</button>
+        <button class="login-btn login-s login-w" data-role="admin">Sign in as Admin</button>
 
+        <p class="login-muted login-center login-create">
+          New to Wellcare? <a class="login-link" href="sign-up.html">Create an account</a>
+        </p>
+        <p class="login-muted login-center login-reset-wrap">
+          <a class="login-link" href="#" id="reset">Reset demo data</a>
+        </p>
+      </form>
+    </div>
 
-        <footer>
-          <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
-          <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
-          <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
-        </footer>
-        
-    </main>
+    <footer>
+      <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
+      <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
+      <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
+    </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
