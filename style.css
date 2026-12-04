@@ -1949,13 +1949,17 @@ td select {
   font-size: 14px;
 }
 
-#docForm .field {
-  margin-bottom: 14px;
+#docForm label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
 }
 
-#docForm .field input {
+#docForm input,
+#docForm select {
   width: 100%;
   padding: 9px 12px;
+  margin-bottom: 14px;
   font-size: 15px;
   border: 1px solid var(--sand);
   border-radius: 8px;

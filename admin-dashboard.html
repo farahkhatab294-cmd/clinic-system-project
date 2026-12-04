@@ -1,175 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wellcare+</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wellcare+</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body data-role="admin" data-page="adash">
-
-    <main>
-      <div class="layout">
-        <aside class="sidebar">
-          <div>
-            <h1 class="logo">wellcare+</h1>
-            <p class="portal-label">ADMIN PORTAL</p>
-
-            <nav class="menu">
-              <a href="admin-dashboard.html" class="active">Admin Dashboard</a>
-            </nav>
-          </div>
-
-          <a href="login-page.html" class="logout" id="logout">Log out</a>
-        </aside>
-
-        <section class="content">
-          <header class="topbar">
-            <span>Admin Dashboard</span>
-            <span class="user-name" id="who"></span>
-          </header>
-
-          <div class="page-body">
-            <h2 class="page-title">Admin Dashboard</h2>
-            <p class="page-subtitle">Manage doctors, appointments, and patients in one place.</p>
-
-            <div class="stats">
-              <div class="card stat">
-                <b id="aDocs">0</b>
-                <span>Active doctors</span>
-              </div>
-              <div class="card stat">
-                <b id="aToday">0</b>
-                <span>Today's appointments</span>
-              </div>
-              <div class="card stat">
-                <b id="aPats">0</b>
-                <span>Total patients</span>
-              </div>
-              <div class="card stat">
-                <b id="aSpecs">0</b>
-                <span>Specialties</span>
-              </div>
-            </div>
-
-            <div class="tabs-box">
-              <input type="radio" name="tab" id="a-doc" checked>
-              <input type="radio" name="tab" id="a-app">
-              <input type="radio" name="tab" id="a-pat">
-
-              <div class="tabs">
-                <label for="a-doc">Doctors</label>
-                <label for="a-app">Appointments</label>
-                <label for="a-pat">Patients</label>
-              </div>
-
-              <div class="panels">
-                <div class="panel p-doc">
-                  <div class="two-cols">
-                    <div class="card">
-                      <h3>Doctors</h3>
-                      <div class="table-wrap">
-                        <table>
-                          <thead>
-                            <tr>
-                              <th>Name</th>
-                              <th>Specialty</th>
-                              <th>Days</th>
-                              <th>Status</th>
-                              <th>Actions</th>
-                            </tr>
-                          </thead>
-                          <tbody id="docRows"></tbody>
-                        </table>
-                      </div>
-                    </div>
-
-                    <form class="card" id="docForm">
-                      <h3 id="formTitle">Add doctor</h3>
-
-                      <div class="field">
-                        <label for="dn">Doctor name</label>
-                        <input id="dn" type="text" placeholder="Dr. Ahmed Hassan" required>
-                      </div>
-
-                      <div class="field">
-                        <label for="ds">Specialty</label>
-                        <select id="ds">
-                          <option>Cardiology</option>
-                          <option>General medicine</option>
-                          <option>Dermatology</option>
-                          <option>Orthopedics</option>
-                          <option>Neurology</option>
-                        </select>
-                      </div>
-
-                      <div class="field">
-                        <label for="df">Fee ($)</label>
-                        <input id="df" type="number" min="1" placeholder="50" required>
-                      </div>
-
-                      <div class="field">
-                        <label for="dOn">Status</label>
-                        <select id="dOn">
-                          <option value="1">Active</option>
-                          <option value="0">Inactive</option>
-                        </select>
-                      </div>
-
-                      <button type="submit" class="btn w">Save</button>
-                    </form>
-                  </div>
-                </div>
-
-                <div class="panel p-app">
-                  <div class="card">
-                    <h3>Appointments</h3>
-                    <div class="table-wrap">
-                      <table>
-                        <thead>
-                          <tr>
-                            <th>Patient</th>
-                            <th>Doctor</th>
-                            <th>Date & time</th>
-                            <th>Status</th>
-                          </tr>
-                        </thead>
-                        <tbody id="apRows"></tbody>
-                      </table>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="panel p-pat">
-                  <div class="card">
-                    <h3>Patients</h3>
-                    <div class="table-wrap">
-                      <table>
-                        <thead>
-                          <tr>
-                            <th>Name</th>
-                            <th>Email</th>
-                            <th>Actions</th>
-                          </tr>
-                        </thead>
-                        <tbody id="patRows"></tbody>
-                      </table>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+  <main>
+    <aside class="sidebar">
+      <div>
+        <h1 class="logo">wellcare+</h1>
+        <p class="portal-label">ADMIN PORTAL</p>
+        <nav class="menu">
+          <a href="admin-dashboard.html" class="active">Admin Dashboard</a>
+        </nav>
       </div>
+      <a href="login-page.html" class="logout" id="logout">Log out</a>
+    </aside>
 
-      <footer>
-        <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
-        <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
-        <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
-      </footer>
-    </main>
+    <section class="content">
+      <header class="topbar">
+        <span>Admin Dashboard</span>
+        <span class="user-name" id="who"></span>
+      </header>
 
-    <script src="script.js"></script>
+      <div class="page-body">
+        <h2 class="page-title">Admin Dashboard</h2>
+        <p class="page-subtitle">Manage doctors, appointments, and patients in one place.</p>
+
+        <div class="stats">
+          <div class="card stat"><b id="aDocs">0</b><span>Active doctors</span></div>
+          <div class="card stat"><b id="aToday">0</b><span>Today's appointments</span></div>
+          <div class="card stat"><b id="aPats">0</b><span>Total patients</span></div>
+          <div class="card stat"><b id="aSpecs">0</b><span>Specialties</span></div>
+        </div>
+
+        <div class="tabs-box">
+          <input type="radio" name="tab" id="a-doc" checked>
+          <input type="radio" name="tab" id="a-app">
+          <input type="radio" name="tab" id="a-pat">
+
+          <div class="tabs">
+            <label for="a-doc">Doctors</label>
+            <label for="a-app">Appointments</label>
+            <label for="a-pat">Patients</label>
+          </div>
+
+          <div class="panels">
+            <div class="panel p-doc">
+              <div class="two-cols">
+                <div class="card">
+                  <h3>Doctors</h3>
+                  <div class="table-wrap">
+                    <table>
+                      <thead><tr><th>Name</th><th>Specialty</th><th>Days</th><th>Status</th><th>Actions</th></tr></thead>
+                      <tbody id="docRows"></tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <form class="card" id="docForm">
+                  <h3 id="formTitle">Add doctor</h3>
+                  <label for="dn">Doctor name</label>
+                  <input id="dn" type="text" placeholder="Dr. Ahmed Hassan" required>
+                  <label for="ds">Specialty</label>
+                  <select id="ds">
+                    <option>Cardiology</option>
+                    <option>General medicine</option>
+                    <option>Dermatology</option>
+                    <option>Orthopedics</option>
+                    <option>Neurology</option>
+                  </select>
+                  <label for="df">Fee ($)</label>
+                  <input id="df" type="number" min="1" placeholder="50" required>
+                  <label for="dOn">Status</label>
+                  <select id="dOn">
+                    <option value="1">Active</option>
+                    <option value="0">Inactive</option>
+                  </select>
+                  <button type="submit" class="btn w">Save</button>
+                </form>
+              </div>
+            </div>
+
+            <div class="panel p-app">
+              <div class="card">
+                <h3>Appointments</h3>
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>Patient</th><th>Doctor</th><th>Date & time</th><th>Status</th></tr></thead>
+                    <tbody id="apRows"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel p-pat">
+              <div class="card">
+                <h3>Patients</h3>
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>Name</th><th>Email</th><th>Actions</th></tr></thead>
+                    <tbody id="patRows"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
+      <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
+      <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
