@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -13,7 +13,7 @@
           <div class="ddash-logo">wellcare+</div>
           <p class="ddash-portal">DOCTOR PORTAL</p>
           <nav class="ddash-nav">
-            <a href="doctor-dashboard.html" class="on">Doctor Dashboard</a>
+            <a href="doctor-dashboard.html" class="active">Doctor Dashboard</a>
           </nav>
         </div>
         <a class="ddash-out" id="logout" href="login-page.html">Log out</a>
@@ -35,14 +35,22 @@
           </div>
 
           <div class="ddash-grid">
-            <div class="ddash-card ddash-stat"><b id="sTotal">0</b>Appointments</div>
-            <div class="ddash-card ddash-stat"><b id="sDone">0</b>Completed visits</div>
-            <div class="ddash-card ddash-stat"><b id="sLeft">0</b>Patients remaining</div>
+            <div class="ddash-card ddash-stat">
+              <b id="sTotal">0</b>Appointments
+            </div>
+            <div class="ddash-card ddash-stat">
+              <b id="sDone">0</b>Completed visits
+            </div>
+            <div class="ddash-card ddash-stat">
+              <b id="sLeft">0</b>Patients remaining
+            </div>
           </div>
 
           <div class="ddash-card">
             <h3>Schedule</h3>
-            <p class="ddash-muted">Change a status or type a note. It is saved automatically.</p>
+            <p class="ddash-muted">
+              Change a status or type a note. It is saved automatically.
+            </p>
             <div class="ddash-scroll">
               <table>
                 <thead>
@@ -61,7 +69,9 @@
 
           <div class="ddash-card">
             <h3>Your availability</h3>
-            <p class="ddash-muted">Patients can only book the days and hours chosen here.</p>
+            <p class="ddash-muted">
+              Patients can only book the days and hours chosen here.
+            </p>
             <div class="days">
               <label><input type="checkbox" value="1" /> Mon</label>
               <label><input type="checkbox" value="2" /> Tue</label>
@@ -79,14 +89,22 @@
               <option value="pm">1:00 PM to 5:00 PM</option>
             </select>
 
-            <button type="button" class="ddash-btn" id="saveAv">Save availability</button>
+            <button type="button" class="ddash-btn" id="saveAv">
+              Save availability
+            </button>
           </div>
         </section>
 
         <footer>
-          <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
+          <span
+            ><b>wellcare+</b> Wellcare Medical Center, 24 Green Street,
+            Downtown</span
+          >
           <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
-          <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
+          <span
+            >&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking
+            System</span
+          >
         </footer>
       </main>
     </div>

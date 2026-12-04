@@ -20,7 +20,7 @@ body {
 }
 
 footer {
- position: fixed;
+  position: fixed;
   bottom: 0;
   left: 0;
   right: 0;
@@ -35,18 +35,20 @@ footer {
   font-size: 13px;
 }
 footer b {
-    color: var(--green); 
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 15px;
-    margin-right: 4px; }
-    @media (max-width: 800px)
-    { footer { padding: 16px 18px; }
+  color: var(--green);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  margin-right: 4px;
 }
-
+@media (max-width: 800px) {
+  footer {
+    padding: 16px 18px;
+  }
+}
 
 /*  Login page  */
 
-body.login-page {
+body.loginPage {
   margin: 0;
   display: flex;
   flex-direction: column;
@@ -58,42 +60,42 @@ body.login-page {
   line-height: 1.5;
 }
 
-.login-page,
-.login-page * {
+.loginPage,
+.loginPage * {
   box-sizing: border-box;
 }
 
-.login-page h1 {
+.loginPage h1 {
   font-size: 30px;
   margin: 0 0 6px;
   line-height: 1.2;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.login-page h2 {
+.loginPage h2 {
   font-size: 24px;
   margin: 0 0 4px;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.login-page :focus-visible {
+.loginPage :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.login-logo {
+.loginLogo {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 24px;
   font-weight: 700;
   color: var(--green);
 }
 
-.login-muted {
+.smalltxt {
   color: var(--muted);
   margin: 0 0 16px;
 }
 
-.login-center {
+.centertext {
   text-align: center;
 }
 
@@ -107,7 +109,7 @@ body.login-page {
   text-decoration: underline;
 }
 
-.login-btn {
+.loginBtn {
   display: inline-block;
   padding: 12px 18px;
   border: 0;
@@ -119,28 +121,28 @@ body.login-page {
   cursor: pointer;
 }
 
-.login-btn:hover {
+.loginBtn:hover {
   opacity: 0.94;
 }
 
-.login-btn.login-s {
+.loginBtn.loginS {
   background: var(--sand);
   color: var(--green);
 }
 
-.login-btn.login-w {
+.loginBtn.loginW {
   width: 100%;
   text-align: center;
   margin-bottom: 12px;
 }
 
-.login-page label {
+.loginPage label {
   display: block;
   font-weight: 500;
   font-size: 14px;
 }
 
-.login-page input {
+.loginPage input {
   width: 100%;
   margin: 6px 0 14px;
   padding: 12px;
@@ -151,18 +153,18 @@ body.login-page {
   font: inherit;
 }
 
-.login-err {
+.errorbox {
   color: var(--accent-dark);
   min-height: 22px;
   margin: 8px 0;
 }
 
-.login-split {
+.mainbox {
   display: flex;
   flex: 1;
 }
 
-.login-hero {
+.leftside {
   flex: 1;
   padding: 40px;
   display: flex;
@@ -172,17 +174,17 @@ body.login-page {
   color: #ffffff;
 }
 
-.login-hero .login-logo {
+.leftside .loginLogo {
   color: #ffffff;
   margin-bottom: auto;
 }
 
-.login-hero p {
+.leftside p {
   margin: 0;
   opacity: 0.85;
 }
 
-.login-form {
+.formbox {
   flex: 1;
   max-width: 560px;
   width: 100%;
@@ -193,7 +195,7 @@ body.login-page {
   justify-content: center;
 }
 
-.login-create {
+.createbox {
   margin-top: 10px;
 }
 
@@ -202,23 +204,19 @@ body.login-page {
 }
 
 @media (max-width: 800px) {
-  .login-split {
+  .mainbox {
     flex-direction: column;
   }
 
-  .login-hero,
-  .login-form {
+  .leftside,
+  .formbox {
     padding: 18px;
   }
 
-  .login-form {
+  .formbox {
     padding-bottom: 96px;
   }
 }
-
-
-
-
 
 /*  signup page  */
 
@@ -382,15 +380,8 @@ body.signup-page {
   }
 }
 
-
-
-
-
-
-
 /*  patient dashboard page  */
-
-body.pdash-page {
+body.PDashPage {
   margin: 0;
   min-height: 100vh;
   background: var(--bg);
@@ -400,33 +391,33 @@ body.pdash-page {
   line-height: 1.5;
 }
 
-.pdash-page,
-.pdash-page * {
+.PDashPage,
+.PDashPage * {
   box-sizing: border-box;
 }
 
-.pdash-page h1 {
+.PDashPage h1 {
   font-size: 30px;
   margin: 0 0 6px;
   line-height: 1.2;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.pdash-page h3 {
+.PDashPage h3 {
   font-size: 19px;
   margin: 2px 0 8px;
 }
 
-.pdash-page :focus-visible {
+.PDashPage :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.pdash-app {
+.PDashApp {
   min-height: 100vh;
 }
 
-.pdash-aside {
+.sidebar {
   position: fixed;
   top: 0;
   bottom: 0;
@@ -440,7 +431,7 @@ body.pdash-page {
   justify-content: space-between;
 }
 
-.pdash-logo {
+.logo {
   margin: 0 0 6px 8px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 28px;
@@ -449,20 +440,20 @@ body.pdash-page {
   color: var(--green);
 }
 
-.pdash-portal {
+.portal-label {
   margin: 0 0 36px 8px;
   font-size: 12px;
   color: var(--muted);
 }
 
-.pdash-nav {
+.menu {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.pdash-nav a,
-.pdash-out {
+.menu a,
+.logout {
   padding: 11px 16px;
   border-radius: 10px;
   color: var(--muted);
@@ -471,25 +462,25 @@ body.pdash-page {
   font-weight: 500;
 }
 
-.pdash-nav a:hover,
-.pdash-out:hover {
+.menu a:hover,
+.logout:hover {
   background: var(--bg);
 }
 
-.pdash-nav a.on {
+.menu a.active {
   background: var(--sand);
   color: var(--green);
   font-weight: 700;
 }
 
-.pdash-main {
+.mainpart {
   margin-left: 230px;
   min-width: 0;
   display: flex;
   flex-direction: column;
 }
 
-.pdash-header {
+.topbar {
   display: flex;
   justify-content: space-between;
   padding: 22px 30px;
@@ -498,18 +489,18 @@ body.pdash-page {
   border-bottom: 1px solid var(--sand);
 }
 
-.pdash-header b {
+.topbar b {
   color: var(--ink);
 }
 
-.pdash-section {
+.contentbox {
   flex: 1;
   padding: 26px 30px 104px;
   max-width: 1100px;
   width: 100%;
 }
 
-.pdash-top {
+.PDashTop {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -518,22 +509,22 @@ body.pdash-page {
   margin-bottom: 18px;
 }
 
-.pdash-muted {
+.PDashMuted {
   color: var(--muted);
   margin: 0 0 16px;
 }
 
-.pdash-link {
+.PDashLink {
   color: var(--green);
   font-weight: 700;
   text-decoration: none;
 }
 
-.pdash-link:hover {
+.PDashLink:hover {
   text-decoration: underline;
 }
 
-.pdash-card {
+.PDashCard {
   background: var(--card);
   border: 1px solid var(--sand);
   border-radius: 16px;
@@ -541,12 +532,12 @@ body.pdash-page {
   margin-bottom: 16px;
 }
 
-.pdash-soft {
+.PDashSoft {
   background: var(--sand);
   border-color: var(--sand);
 }
 
-.pdash-row {
+.PDashRow {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -554,20 +545,20 @@ body.pdash-page {
   gap: 12px;
 }
 
-.pdash-grid {
+.PDashGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 16px;
   margin-bottom: 16px;
 }
 
-.pdash-stat b {
+.PDashStat b {
   font-size: 32px;
   color: var(--green);
   margin-right: 10px;
 }
 
-.pdash-page a.pdash-btn {
+.PDashPage a.PDashBtn {
   display: inline-block;
   padding: 12px 18px;
   border: 0;
@@ -580,11 +571,11 @@ body.pdash-page {
   cursor: pointer;
 }
 
-.pdash-page a.pdash-btn:hover {
+.PDashPage a.PDashBtn:hover {
   opacity: 0.94;
 }
 
-.pdash-page #docs .car {
+.PDashPage #docs .car {
   display: flex;
   flex-direction: column;
   background: var(--card);
@@ -593,26 +584,26 @@ body.pdash-page {
   padding: 20px;
 }
 
-.pdash-page #docs .car h4 {
+.PDashPage #docs .car h4 {
   margin: 0 0 8px;
   color: var(--green);
   font-size: 14px;
 }
 
-.pdash-page #docs .car h2 {
+.PDashPage #docs .car h2 {
   margin: 0 0 8px;
   color: var(--accent-dark);
   font-size: 20px;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.pdash-page #docs .car p {
+.PDashPage #docs .car p {
   margin: 0 0 16px;
   color: var(--muted);
   font-size: 14px;
 }
 
-.pdash-page #docs .car button {
+.PDashPage #docs .car button {
   align-self: flex-start;
   margin-top: auto;
   padding: 10px 16px;
@@ -624,16 +615,18 @@ body.pdash-page {
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
 }
 
-.pdash-page #docs .car button:hover {
+.PDashPage #docs .car button:hover {
   background: var(--green);
   color: var(--card);
 }
 
 @media (max-width: 800px) {
-  .pdash-aside {
+  .sidebar {
     position: static;
     width: 100%;
     padding: 20px 16px;
@@ -643,191 +636,187 @@ body.pdash-page {
     gap: 12px;
   }
 
-  .pdash-logo {
+  .logo {
     margin: 0;
   }
 
-  .pdash-portal {
+  .portal-label {
     display: none;
   }
 
-  .pdash-nav {
+  .menu {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 6px;
   }
 
-  .pdash-main {
+  .mainpart {
     margin-left: 0;
   }
 
-  .pdash-header,
-  .pdash-section {
+  .topbar,
+  .contentbox {
     padding: 18px;
   }
 
-  .pdash-section {
+  .contentbox {
     padding-bottom: 108px;
   }
 }
-
-
-
-
 /*  Doctors list page  */
- body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: Arial, sans-serif;
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Arial, sans-serif;
 }
 
- .x {
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 24px 4% 100px; /* bottom space so the fixed footer doesn't cover the last row */
-    font-family: Georgia, "Times New Roman", serif;
+.x {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 4% 100px; /* bottom space so the fixed footer doesn't cover the last row */
+  font-family: Georgia, "Times New Roman", serif;
 }
 .x h1 {
-    margin: 0 0 8px;
-    font-size: 34px;
+  margin: 0 0 8px;
+  font-size: 34px;
 }
 
 .pop {
-    margin: 0 0 20px;
-    color: var(--muted);
-    font-size: 16px;
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 16px;
 }
 
 .f {
-    background: var(--card);
-    border: 1px solid var(--sand);
-    border-radius: 20px;
-    padding: 20px;
-    margin-bottom: 20px;
+  background: var(--card);
+  border: 1px solid var(--sand);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
 }
 
 .f label {
-    display: block;
-    margin-bottom: 8px;
-    font-size: 15px;
-    font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: bold;
 }
 
 .f input,
 .f select {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 16px;
-    border: 1px solid var(--sand);
-    border-radius: 12px;
-    background: var(--card);
-    color: var(--ink);
-    font: inherit;
-    font-size: 15px;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid var(--sand);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
 }
 
 .f select {
-    margin-bottom: 0;
-    cursor: pointer;
+  margin-bottom: 0;
+  cursor: pointer;
 }
 
 #count {
-    margin: 0 0 20px;
-    font-size: 18px;
+  margin: 0 0 20px;
+  font-size: 18px;
 }
 
 .lo {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 18px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
 }
 
 .car {
-    display: flex;
-    flex-direction: column;
-    background: var(--card);
-    border: 1px solid var(--sand);
-    border-radius: 20px;
-    padding: 20px;
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--sand);
+  border-radius: 20px;
+  padding: 20px;
 }
 
 .car h4 {
-    margin: 0 0 10px;
-    color: var(--green);
-    font-size: 14px;
+  margin: 0 0 10px;
+  color: var(--green);
+  font-size: 14px;
 }
 
 .car h2 {
-    margin: 0 0 12px;
-    color: var(--accent-dark);
-    font-size: 20px;
+  margin: 0 0 12px;
+  color: var(--accent-dark);
+  font-size: 20px;
 }
 
 .car p {
-    margin: 0 0 18px;
-    color: var(--muted);
-    font-size: 15px;
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 15px;
 }
 
 .car button {
-    align-self: flex-start;
-    margin-top: auto;
-    padding: 11px 18px;
-    border: none;
-    border-radius: 12px;
-    background: var(--sand);
-    color: var(--green);
-    font: inherit;
-    font-size: 14px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background 0.2s, color 0.2s;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--sand);
+  color: var(--green);
+  font: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
 }
 
 .car button:hover {
-    background: var(--green);
-    color: var(--card);
+  background: var(--green);
+  color: var(--card);
 }
 
 .empty-state {
-    grid-column: 1 / -1;
-    padding: 32px 20px;
-    border: 1px dashed var(--sand);
-    border-radius: 20px;
-    background: var(--card);
-    color: var(--muted);
-    font-size: 16px;
-    text-align: center;
+  grid-column: 1 / -1;
+  padding: 32px 20px;
+  border: 1px dashed var(--sand);
+  border-radius: 20px;
+  background: var(--card);
+  color: var(--muted);
+  font-size: 16px;
+  text-align: center;
 }
 @media (min-width: 600px) {
-    .lo {
-        grid-template-columns: repeat(2, 1fr);
-    }
+  .lo {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 @media (min-width: 900px) {
-    .lo {
-        grid-template-columns: repeat(3, 1fr);
-    }
+  .lo {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 @media (max-width: 600px) {
-    .x h1 {
-        font-size: 30px;
-    }
+  .x h1 {
+    font-size: 30px;
+  }
 
-    .pop {
-        font-size: 15px;
-    }
+  .pop {
+    font-size: 15px;
+  }
 
-    .f,
-    .car {
-        padding: 18px;
-    }
+  .f,
+  .car {
+    padding: 18px;
+  }
 }
 
-
 /*  Doctor profile page  */
-
 
 body.dprof-page {
   margin: 0;
@@ -921,7 +910,7 @@ body.dprof-page {
   background: var(--bg);
 }
 
-.dprof-nav a.on {
+.dprof-nav a.active {
   background: var(--sand);
   color: var(--green);
   font-weight: 700;
@@ -1009,7 +998,9 @@ body.dprof-page {
   border-radius: 50%;
   background: var(--green);
   color: #ffffff;
-  font: 700 26px Georgia, serif;
+  font:
+    700 26px Georgia,
+    serif;
 }
 
 .dprof-page a.dprof-btn {
@@ -1077,8 +1068,6 @@ body.dprof-page {
     padding-bottom: 108px;
   }
 }
-
-
 
 /*  Appointments booking page  */
 .sidebar {
@@ -1149,23 +1138,23 @@ body.dprof-page {
   color: var(--muted);
 }
 
-.user-name {
+.UserName {
   color: var(--ink);
   font-weight: bold;
 }
 
-.page-body {
+.pageBody {
   padding: 30px 30px 120px;
 }
 
-.page-title {
+.pageTitle {
   margin: 0 0 8px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 36px;
   color: var(--ink);
 }
 
-.page-subtitle {
+.pageSubtitle {
   margin: 0 0 24px;
   color: var(--muted);
 }
@@ -1189,13 +1178,13 @@ body.dprof-page {
   margin-bottom: 24px;
 }
 
-.field label {
+.part label {
   display: block;
   margin-bottom: 8px;
   font-weight: bold;
 }
 
-.field select {
+.part select {
   width: 100%;
   padding: 9px 12px;
   font-size: 15px;
@@ -1205,19 +1194,19 @@ body.dprof-page {
   color: var(--ink);
 }
 
-.booking-grid {
+.bigbox {
   display: grid;
   grid-template-columns: 1fr 340px;
   gap: 24px;
 }
 
-.left-col {
+.leftbox {
   display: flex;
   flex-direction: column;
   gap: 24px;
 }
 
-.chips {
+.smallboxes {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
@@ -1253,25 +1242,25 @@ body.dprof-page {
   align-self: start;
 }
 
-.summary-doctor {
+.summaryDoctor {
   margin: 0 0 4px;
   font-weight: bold;
   font-size: 17px;
 }
 
-.summary-place {
+.summaryPlace {
   margin: 0 0 22px;
   color: var(--muted);
 }
 
-.summary-row {
+.summaryRow {
   display: flex;
   justify-content: space-between;
   padding: 11px 0;
   border-bottom: 1px solid var(--sand);
 }
 
-.confirm-btn {
+.confirmBtn {
   width: 100%;
   margin-top: 30px;
   padding: 15px;
@@ -1284,7 +1273,7 @@ body.dprof-page {
   cursor: pointer;
 }
 
-.confirm-btn:disabled {
+.confirmBtn:disabled {
   opacity: 0.5;
   cursor: not-allowed;
 }
@@ -1301,13 +1290,10 @@ body.dprof-page {
   }
 
   .filters,
-  .booking-grid {
+  .bigbox {
     grid-template-columns: 1fr;
   }
 }
-
-
-
 
 /*  My appointments page  */
 
@@ -1397,7 +1383,7 @@ body.mine-page {
   background: var(--bg);
 }
 
-.mine-nav a.on {
+.mine-nav a.active {
   background: var(--sand);
   color: var(--green);
   font-weight: 700;
@@ -1572,9 +1558,6 @@ body.mine-page {
   }
 }
 
-
-
-
 /*  Doctor dashboard page  */
 
 body.ddash-page {
@@ -1663,7 +1646,7 @@ body.ddash-page {
   background: var(--bg);
 }
 
-.ddash-nav a.on {
+.ddash-nav a.active {
   background: var(--sand);
   color: var(--green);
   font-weight: 700;
@@ -1851,7 +1834,6 @@ body.ddash-page {
   }
 }
 
-
 /*  Admin dashboard page  */
 .stats {
   display: grid;
@@ -1928,7 +1910,8 @@ table {
   border-collapse: collapse;
 }
 
-th, td {
+th,
+td {
   text-align: left;
   padding: 12px;
   border-bottom: 1px solid var(--sand);
@@ -1949,17 +1932,13 @@ td select {
   font-size: 14px;
 }
 
-#docForm label {
-  display: block;
-  margin-bottom: 6px;
-  font-weight: bold;
+#docForm .part {
+  margin-bottom: 14px;
 }
 
-#docForm input,
-#docForm select {
+#docForm .part input {
   width: 100%;
   padding: 9px 12px;
-  margin-bottom: 14px;
   font-size: 15px;
   border: 1px solid var(--sand);
   border-radius: 8px;

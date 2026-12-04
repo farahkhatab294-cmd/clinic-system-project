@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -6,62 +6,80 @@
     <title>Patient Dashboard | Wellcare+</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="pdash-page" data-page="pdash" data-role="patient">
-    <div class="pdash-app">
-      <aside class="pdash-aside">
+  <body class="PDashPage" data-page="pdash" data-role="patient">
+    <div class="PDashApp">
+      <aside class="sidebar">
         <div>
-          <div class="pdash-logo">wellcare+</div>
-          <p class="pdash-portal">PATIENT PORTAL</p>
-          <nav class="pdash-nav">
-            <a href="patient-dashboard.html" class="on">Patient Dashboard</a>
+          <div class="logo">wellcare+</div>
+          <p class="portal-label">PATIENT PORTAL</p>
+          <nav class="menu">
+            <a href="patient-dashboard.html" class="active"
+              >Patient Dashboard</a
+            >
             <a href="doctors-list.html">Doctors List</a>
             <a href="appointment-booking.html">Appointment Booking</a>
             <a href="my-appointments.html">My Appointments</a>
           </nav>
         </div>
-        <a class="pdash-out" id="logout" href="login-page.html">Log out</a>
+        <a class="logout" id="logout" href="login-page.html">Log out</a>
       </aside>
 
-      <main class="pdash-main">
-        <header class="pdash-header">
+      <main class="mainpart">
+        <header class="topbar">
           <span>Patient Dashboard</span>
           <b id="who"></b>
         </header>
 
-        <section class="pdash-section">
-          <div class="pdash-top">
+        <section class="contentbox">
+          <div class="PDashTop">
             <div>
               <h1>Hello, <span id="name"></span></h1>
-              <p class="pdash-muted">Your next step to feeling better starts here.</p>
+              <p class="PDashMuted">
+                Your next step to feeling better starts here.
+              </p>
             </div>
-            <a class="pdash-btn" href="doctors-list.html">Find a doctor</a>
+            <a class="PDashBtn" href="doctors-list.html">Find a doctor</a>
           </div>
 
-          <div class="pdash-card pdash-soft pdash-row">
+          <div class="PDashCard PDashSoft PDashRow">
             <div>
               <h3>Keep track of your upcoming visits</h3>
-              <span class="pdash-muted">View, reschedule or cancel your appointments.</span>
+              <span class="PDashMuted"
+                >View, reschedule or cancel your appointments.</span
+              >
             </div>
-            <a class="pdash-btn" href="my-appointments.html">View appointments</a>
+            <a class="PDashBtn" href="my-appointments.html"
+              >View appointments</a
+            >
           </div>
 
-          <div class="pdash-grid">
-            <div class="pdash-card pdash-stat"><b id="nUp">0</b>Upcoming appointments</div>
-            <div class="pdash-card pdash-stat"><b id="nDone">0</b>Completed visits</div>
+          <div class="PDashGrid">
+            <div class="PDashCard PDashStat">
+              <b id="nUp">0</b>Upcoming appointments
+            </div>
+            <div class="PDashCard PDashStat">
+              <b id="nDone">0</b>Completed visits
+            </div>
           </div>
 
-          <div class="pdash-top">
+          <div class="PDashTop">
             <h3>Doctors for you</h3>
-            <a class="pdash-link" href="doctors-list.html">View all doctors</a>
+            <a class="PDashLink" href="doctors-list.html">View all doctors</a>
           </div>
 
-          <div class="pdash-grid" id="docs"></div>
+          <div class="PDashGrid" id="docs"></div>
         </section>
 
         <footer>
-          <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
+          <span
+            ><b>wellcare+</b> Wellcare Medical Center, 24 Green Street,
+            Downtown</span
+          >
           <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
-          <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
+          <span
+            >&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking
+            System</span
+          >
         </footer>
       </main>
     </div>

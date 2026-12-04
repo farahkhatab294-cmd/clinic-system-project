@@ -17,7 +17,9 @@
             <nav class="menu">
               <a href="patient-dashboard.html">Patient Dashboard</a>
               <a href="doctors-list.html">Doctors List</a>
-              <a href="appointment-booking.html" class="active">Appointment Booking</a>
+              <a href="appointment-booking.html" class="active"
+                >Appointment Booking</a
+              >
               <a href="my-appointments.html">My Appointments</a>
             </nav>
           </div>
@@ -28,18 +30,18 @@
         <div class="content">
           <header class="topbar">
             <span>Appointment Booking</span>
-            <span class="user-name" id="who"></span>
+            <span class="UserName" id="who"></span>
           </header>
 
-          <div class="page-body">
-            <h1 class="page-title" id="title">Appointment Booking</h1>
-            <p class="page-subtitle">
+          <div class="pageBody">
+            <h1 class="pageTitle" id="title">Appointment Booking</h1>
+            <p class="pageSubtitle">
               Choose a time that works for you. A time with a line through it is
               already booked.
             </p>
 
             <div class="card filters">
-              <div class="field">
+              <div class="part">
                 <label for="bspec">Specialty</label>
                 <select id="bspec">
                   <option value="">All specialties</option>
@@ -47,47 +49,64 @@
                   <option>General medicine</option>
                   <option>Dermatology</option>
                   <option>Orthopedics</option>
+                  <option>Neurology</option>
                 </select>
               </div>
-              <div class="field">
+              <div class="part">
                 <label for="bdoc">Doctor</label>
                 <select id="bdoc"></select>
               </div>
             </div>
 
-            <div class="booking-grid">
-              <div class="left-col">
+            <div class="bigbox">
+              <div class="leftbox">
                 <div class="card">
                   <h3>Choose a date</h3>
-                  <div class="chips" id="dates"></div>
+                  <div class="smallboxes" id="dates"></div>
                 </div>
 
                 <div class="card">
                   <h3>Available times</h3>
-                  <div class="chips" id="times"></div>
+                  <div class="smallboxes" id="times"></div>
                 </div>
               </div>
 
               <div class="card summary">
                 <h3>Appointment summary</h3>
-                <p class="summary-doctor" id="dname"></p>
-                <p class="summary-place" id="dinfo"></p>
+                <p class="summaryDoctor" id="dname"></p>
+                <p class="summaryPlace" id="dinfo"></p>
 
-                <div class="summary-row"><span>Date</span><b id="sDate"></b></div>
-                <div class="summary-row"><span>Time</span><b id="sTime"></b></div>
-                <div class="summary-row"><span>Patient</span><b id="pname"></b></div>
-                <div class="summary-row"><span>Location</span><b id="room"></b></div>
+                <div class="summaryRow">
+                  <span>Date</span><b id="sDate"></b>
+                </div>
+                <div class="summaryRow">
+                  <span>Time</span><b id="sTime"></b>
+                </div>
+                <div class="summaryRow">
+                  <span>Patient</span><b id="pname"></b>
+                </div>
+                <div class="summaryRow">
+                  <span>Location</span><b id="room"></b>
+                </div>
 
-                <p class="err" id="err"></p>
-                <button class="confirm-btn" id="ok" disabled>Confirm appointment</button>
+                <p class="error1" id="err"></p>
+                <button class="confirmBtn" id="ok" disabled>
+                  Confirm appointment
+                </button>
               </div>
             </div>
           </div>
 
           <footer>
-            <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
+            <span
+              ><b>wellcare+</b> Wellcare Medical Center, 24 Green Street,
+              Downtown</span
+            >
             <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
-            <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
+            <span
+              >&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking
+              System</span
+            >
           </footer>
         </div>
       </div>

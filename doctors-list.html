@@ -1,107 +1,115 @@
-  <!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wellcare+</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body data-page="doctors">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="doctors">
     <main>
-    <aside class="sidebar">
-          <div>
-            <h1 class="logo">wellcare+</h1>
-            <p class="portal-label">PATIENT PORTAL</p>
+      <aside class="sidebar">
+        <div>
+          <h1 class="logo">wellcare+</h1>
+          <p class="portal-label">PATIENT PORTAL</p>
 
-            <nav class="menu">
-              <a href="patient-dashboard.html">Patient Dashboard</a>
-              <a href="doctors-list.html" class="active">Doctors List</a>
-              <a href="appointment-booking.html"
-                > Appointment Booking</a>
-              <a href="my-appointments.html">My Appointment</a>
-            </nav>
-          </div>
+          <nav class="menu">
+            <a href="patient-dashboard.html">Patient Dashboard</a>
+            <a href="doctors-list.html" class="active">Doctors List</a>
+            <a href="appointment-booking.html"> Appointment Booking</a>
+            <a href="my-appointments.html">My Appointment</a>
+          </nav>
+        </div>
 
-          <a href="login-page.html" class="logout" id="logout">Log out</a>
-        </aside>
-        <div class="content">
+        <a href="login-page.html" class="logout" id="logout">Log out</a>
+      </aside>
+      <div class="content">
         <header class="topbar">
-            <span>Doctors List</span>
-            <span class="user-name" id="who"></span>
-          </header>
-          </div>
-<section class="x">
+          <span>Doctors List</span>
+          <span class="UserName" id="who"></span>
+        </header>
+      </div>
+      <section class="x">
         <h1>Doctors List</h1>
         <p class="pop">Good care begins with the right specialist.</p>
 
         <div class="f">
-            <label>Search by doctor name</label>
-            <input type="text" id="q" placeholder="For example: Farah">
+          <label>Search by doctor name</label>
+          <input type="text" id="q" placeholder="For example: Farah" />
 
-            <label>Specialty</label>
-            <select id="spec">
-                <option value="">All specialties</option>
-                <option value="Cardiology">Cardiology</option>
-                <option value="General medicine">General medicine</option>
-                <option value="Dermatology">Dermatology</option>
-                <option value="Orthopedics">Orthopedics</option>
-                <option value="Neurology">Neurology</option>
-
-            </select>
+          <label>Specialty</label>
+          <select id="spec">
+            <option value="">All specialties</option>
+            <option value="Cardiology">Cardiology</option>
+            <option value="General medicine">General medicine</option>
+            <option value="Dermatology">Dermatology</option>
+            <option value="Orthopedics">Orthopedics</option>
+            <option value="Neurology">Neurology</option>
+          </select>
         </div>
 
         <h3 id="count">5 doctor(s) available</h3>
 
-              <div class="lo" id="list">
+        <div class="lo" id="list">
+          <div class="car" data-name="Sarah Essam" data-specialty="Cardiology">
+            <h4>Cardiology</h4>
+            <h2>Dr. Sarah Essam</h2>
+            <p>12 years of experience</p>
+            <button onclick="profile('Dr. Sarah Essam')">View profile</button>
+          </div>
 
-                <div class="car" data-name="Sarah Essam" data-specialty="Cardiology">
-                <h4>Cardiology</h4>
-                <h2>Dr. Sarah Essam</h2>
-                <p>12 years of experience</p>
-                <button onclick="profile('Dr. Sarah Essam')">View profile</button>
-                </div>
+          <div
+            class="car"
+            data-name="Diaa ALawady"
+            data-specialty="General medicine"
+          >
+            <h4>General medicine</h4>
+            <h2>Dr. Diaa ALawady</h2>
+            <p>9 years of experience</p>
+            <button onclick="profile('Dr. Diaa ALawady')">View profile</button>
+          </div>
 
-                <div class="car" data-name="Diaa ALawady" data-specialty="General medicine">
-                <h4>General medicine</h4>
-                <h2>Dr. Diaa ALawady</h2>
-                <p>9 years of experience</p>
-                <button onclick="profile('Dr. Diaa ALawady')">View profile</button>
-                </div>
+          <div class="car" data-name="Farah Gamal" data-specialty="Dermatology">
+            <h4>Dermatology</h4>
+            <h2>Dr. Farah Gamal</h2>
+            <p>7 years of experience</p>
+            <button onclick="profile('Dr. Farah Gamal')">View profile</button>
+          </div>
 
-            <div class="car" data-name="Farah Gamal" data-specialty="Dermatology">
-                <h4>Dermatology</h4>
-                <h2> Dr. Farah Gamal</h2>
-                <p>7 years of experience</p>
-                <button onclick="profile('Dr. Farah Gamal')">View profile</button>
-            </div>
+          <div class="car" data-name="Shahd Nehad" data-specialty="Orthopedics">
+            <h4>Orthopedics</h4>
+            <h2>Dr. Shahd Nehad</h2>
+            <p>6 years of experience</p>
+            <button onclick="profile('Dr. Shahd Nehad')">View profile</button>
+          </div>
 
-            <div class="car" data-name="Shahd Nehad" data-specialty="Orthopedics">
-                <h4>Orthopedics</h4>
-                <h2>Dr. Shahd Nehad</h2>
-                <p> 6 years of experience</p>
-                <button onclick="profile('Dr. Shahd Nehad')">View profile</button>
-            </div>
-
-           <div class="car" data-name="Youssef Hisham" data-specialty="Neurology">
-               <h4>Neurology</h4>
-               <h2>Dr. Youssef Hisham</h2>
-               <p>10 years of experience</p>
-            <button onclick="profile('Dr. Youssef Hisham')">View profile</button>
-    
-         </div>
-
-</div>
-</section >
-        <footer>
-          <span><b>wellcare+</b> Wellcare Medical Center, 24 Green Street, Downtown</span>
-          <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
-          <span>&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking System</span>
-        </footer>
-        
+          <div
+            class="car"
+            data-name="Youssef Hisham"
+            data-specialty="Neurology"
+          >
+            <h4>Neurology</h4>
+            <h2>Dr. Youssef Hisham</h2>
+            <p>10 years of experience</p>
+            <button onclick="profile('Dr. Youssef Hisham')">
+              View profile
+            </button>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <span
+          ><b>wellcare+</b> Wellcare Medical Center, 24 Green Street,
+          Downtown</span
+        >
+        <span>Open Monday to Friday, 9:00 AM to 5:00 PM</span>
+        <span
+          >&copy; 2026 Wellcare+ &middot; Clinic Appointment Booking
+          System</span
+        >
+      </footer>
     </main>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
-
- 
