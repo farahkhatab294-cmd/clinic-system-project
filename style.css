@@ -121,6 +121,25 @@ body.loginPage {
   cursor: pointer;
 }
 
+ .mylink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--green);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+ .mylink:hover {
+  text-decoration: underline;
+}
+
 .loginBtn:hover {
   opacity: 0.94;
 }
@@ -220,7 +239,7 @@ body.loginPage {
 
 /*  signup page  */
 
-body.signup-page {
+body.signupbody {
   margin: 0;
   display: flex;
   flex-direction: column;
@@ -232,37 +251,37 @@ body.signup-page {
   line-height: 1.5;
 }
 
-.signup-page,
-.signup-page * {
+.signupbody,
+.signupbody * {
   box-sizing: border-box;
 }
 
-.signup-page h1 {
+.signupbody h1 {
   font-size: 30px;
   margin: 0 0 6px;
   line-height: 1.2;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.signup-page h2 {
+.signupbody h2 {
   font-size: 24px;
   margin: 0 0 4px;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.signup-page :focus-visible {
+.signupbody :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.signup-logo {
+.signuplogoo {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 24px;
   font-weight: 700;
   color: var(--green);
 }
 
-.signup-muted {
+.signuptext {
   color: var(--muted);
   margin: 0 0 16px;
 }
@@ -302,13 +321,13 @@ body.signup-page {
   text-align: center;
 }
 
-.signup-page label {
+.signupbody label {
   display: block;
   font-weight: 500;
   font-size: 14px;
 }
 
-.signup-page input {
+.signupbody input {
   width: 100%;
   margin: 6px 0 14px;
   padding: 12px;
@@ -319,18 +338,18 @@ body.signup-page {
   font: inherit;
 }
 
-.signup-err {
+.signup2 {
   color: var(--accent-dark);
   min-height: 22px;
   margin: 8px 0;
 }
 
-.signup-split {
+.signup-1 {
   display: flex;
   flex: 1;
 }
 
-.signup-hero {
+.signupmainnn {
   flex: 1;
   padding: 40px;
   display: flex;
@@ -340,17 +359,17 @@ body.signup-page {
   color: #ffffff;
 }
 
-.signup-hero .signup-logo {
+.signupmainnn .signuplogoo {
   color: #ffffff;
   margin-bottom: auto;
 }
 
-.signup-hero p {
+.signupmainnn p {
   margin: 0;
   opacity: 0.85;
 }
 
-.signup-form {
+.signupform{
   flex: 1;
   max-width: 560px;
   width: 100%;
@@ -366,16 +385,16 @@ body.signup-page {
 }
 
 @media (max-width: 800px) {
-  .signup-split {
+  .signup-1 {
     flex-direction: column;
   }
 
-  .signup-hero,
-  .signup-form {
+  .signupmainnn,
+  .signupform{
     padding: 18px;
   }
 
-  .signup-form {
+  .signupform{
     padding-bottom: 96px;
   }
 }
@@ -663,6 +682,7 @@ body.PDashPage {
     padding-bottom: 108px;
   }
 }
+
 /*  Doctors list page  */
 body {
   background: var(--bg);
@@ -818,7 +838,7 @@ body {
 
 /*  Doctor profile page  */
 
-body.dprof-page {
+body.docprofbody{
   margin: 0;
   min-height: 100vh;
   background: var(--bg);
@@ -828,39 +848,39 @@ body.dprof-page {
   line-height: 1.5;
 }
 
-.dprof-page,
-.dprof-page * {
+.docprofbody,
+.docprofbody * {
   box-sizing: border-box;
 }
 
-.dprof-page h1 {
+.docprofbody h1 {
   font-size: 30px;
   margin: 0 0 6px;
   line-height: 1.2;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.dprof-page h2 {
+.docprofbody h2 {
   font-size: 24px;
   margin: 0 0 6px;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.dprof-page h3 {
+.docprofbody h3 {
   font-size: 19px;
   margin: 2px 0 10px;
 }
 
-.dprof-page :focus-visible {
+.docprofbody:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.dprof-app {
+.docprofff {
   min-height: 100vh;
 }
 
-.dprof-aside {
+.docprofsid {
   position: fixed;
   top: 0;
   bottom: 0;
@@ -874,7 +894,7 @@ body.dprof-page {
   justify-content: space-between;
 }
 
-.dprof-logo {
+.docproflogo {
   margin: 0 0 6px 8px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 28px;
@@ -883,19 +903,19 @@ body.dprof-page {
   color: var(--green);
 }
 
-.dprof-portal {
+.docprofport {
   margin: 0 0 36px 8px;
   font-size: 12px;
   color: var(--muted);
 }
 
-.dprof-nav {
+.docprofnavv {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.dprof-nav a,
+.docprofnavv a,
 .dprof-out {
   padding: 11px 16px;
   border-radius: 10px;
@@ -905,25 +925,25 @@ body.dprof-page {
   font-weight: 500;
 }
 
-.dprof-nav a:hover,
+.docprofnavv a:hover,
 .dprof-out:hover {
   background: var(--bg);
 }
 
-.dprof-nav a.active {
+.docprofnavv a.active {
   background: var(--sand);
   color: var(--green);
   font-weight: 700;
 }
 
-.dprof-main {
+.doprofmiann {
   margin-left: 230px;
   min-width: 0;
   display: flex;
   flex-direction: column;
 }
 
-.dprof-header {
+.docprofheader {
   display: flex;
   justify-content: space-between;
   padding: 22px 30px;
@@ -932,18 +952,18 @@ body.dprof-page {
   border-bottom: 1px solid var(--sand);
 }
 
-.dprof-header b {
+.docprofheader b {
   color: var(--ink);
 }
 
-.dprof-section {
+.dprofsection {
   flex: 1;
   padding: 26px 30px 104px;
   max-width: 1100px;
   width: 100%;
 }
 
-.dprof-muted {
+.dproftxt {
   color: var(--muted);
   margin: 0 0 16px;
 }
@@ -965,7 +985,7 @@ body.dprof-page {
   align-items: start;
 }
 
-.dprof-card {
+.dprocard {
   background: var(--card);
   border: 1px solid var(--sand);
   border-radius: 16px;
@@ -989,7 +1009,7 @@ body.dprof-page {
   border-bottom: 1px solid var(--sand);
 }
 
-.dprof-avatar {
+.dprof-avatar { 
   width: 72px;
   height: 72px;
   margin-bottom: 12px;
@@ -1003,7 +1023,8 @@ body.dprof-page {
     serif;
 }
 
-.dprof-page a.dprof-btn {
+.docprofbody
+.dprof-btn {
   display: inline-block;
   padding: 12px 18px;
   border: 0;
@@ -1016,18 +1037,20 @@ body.dprof-page {
   cursor: pointer;
 }
 
-.dprof-page a.dprof-btn:hover {
+.docprofbody
+.dprof-btn:hover {
   opacity: 0.94;
 }
 
-.dprof-page a.dprof-w {
+.docprofbody
+.dprof-w {
   width: 100%;
   text-align: center;
   margin-top: 16px;
 }
 
 @media (max-width: 800px) {
-  .dprof-aside {
+  .docprofsid {
     position: static;
     width: 100%;
     padding: 20px 16px;
@@ -1037,21 +1060,21 @@ body.dprof-page {
     gap: 12px;
   }
 
-  .dprof-logo {
+  .docproflogo {
     margin: 0;
   }
 
-  .dprof-portal {
+  .docprofport {
     display: none;
   }
 
-  .dprof-nav {
+  .docprofnavv {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 6px;
   }
 
-  .dprof-main {
+  .doprofmiann {
     margin-left: 0;
   }
 
@@ -1059,12 +1082,12 @@ body.dprof-page {
     grid-template-columns: 1fr;
   }
 
-  .dprof-header,
-  .dprof-section {
+  .docprofheader,
+  .dprofsection {
     padding: 18px;
   }
 
-  .dprof-section {
+  .dprofsection {
     padding-bottom: 108px;
   }
 }
@@ -1297,7 +1320,7 @@ body.dprof-page {
 
 /*  My appointments page  */
 
-body.mine-page {
+body.mappobody {
   margin: 0;
   min-height: 100vh;
   background: var(--bg);
@@ -1307,24 +1330,24 @@ body.mine-page {
   line-height: 1.5;
 }
 
-.mine-page,
-.mine-page * {
+.mappobody,
+.mappobody * {
   box-sizing: border-box;
 }
 
-.mine-page h1 {
+.mappobody h1 {
   font-size: 30px;
   margin: 0 0 6px;
   line-height: 1.2;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.mine-page h3 {
+.mappobody h3 {
   font-size: 19px;
   margin: 2px 0 8px;
 }
 
-.mine-page :focus-visible {
+.mappobody :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -1362,14 +1385,14 @@ body.mine-page {
   color: var(--muted);
 }
 
-.mine-nav {
+.navvv{
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.mine-nav a,
-.mine-out {
+.navvv a,
+.mappp {
   padding: 11px 16px;
   border-radius: 10px;
   color: var(--muted);
@@ -1378,18 +1401,18 @@ body.mine-page {
   font-weight: 500;
 }
 
-.mine-nav a:hover,
-.mine-out:hover {
+.navvv a:hover,
+.mappp:hover {
   background: var(--bg);
 }
 
-.mine-nav a.active {
+.navvv a.active {
   background: var(--sand);
   color: var(--green);
   font-weight: 700;
 }
 
-.mine-main {
+.myappointmain {
   margin-left: 230px;
   min-width: 0;
   display: flex;
@@ -1409,7 +1432,7 @@ body.mine-page {
   color: var(--ink);
 }
 
-.mine-section {
+.appsec {
   flex: 1;
   padding: 26px 30px 104px;
   max-width: 1100px;
@@ -1425,12 +1448,12 @@ body.mine-page {
   margin-bottom: 18px;
 }
 
-.mine-muted {
+.minemuted {
   color: var(--muted);
   margin: 0 0 16px;
 }
 
-.mine-page a.mine-btn {
+.mappobody a.mine-btn {
   display: inline-block;
   padding: 12px 18px;
   border: 0;
@@ -1443,23 +1466,23 @@ body.mine-page {
   cursor: pointer;
 }
 
-.mine-page a.mine-btn:hover {
+.mappobody a.mine-btn:hover {
   opacity: 0.94;
 }
 
-.mine-page .appt {
+.mappobody .appt {
   border-top: 6px solid var(--green);
 }
 
-.mine-page h3.dn {
+.mappobody h3.dn {
   color: var(--accent);
 }
 
-.mine-page .time {
+.mappobody .time {
   color: var(--green);
 }
 
-.mine-page .st {
+.mappobody .st {
   display: inline-block;
   margin-top: 8px;
   font-weight: 700;
@@ -1467,12 +1490,12 @@ body.mine-page {
   color: var(--green);
 }
 
-.mine-page .st.pending {
+.mappobody .st.pending {
   color: var(--muted);
 }
 
-.mine-page .st.cancelled,
-.mine-page .st.no-show {
+.mappobody .st.cancelled,
+.mappobody .st.no-show {
   color: var(--accent-dark);
 }
 
@@ -1538,29 +1561,29 @@ body.mine-page {
     display: none;
   }
 
-  .mine-nav {
+  .navvv{
     flex-direction: row;
     flex-wrap: wrap;
     gap: 6px;
   }
 
-  .mine-main {
+  .myappointmain {
     margin-left: 0;
   }
 
   .mine-header,
-  .mine-section {
+  .appsec {
     padding: 18px;
   }
 
-  .mine-section {
+  .appsec {
     padding-bottom: 108px;
   }
 }
 
 /*  Doctor dashboard page  */
 
-body.ddash-page {
+body.ddashbody {
   margin: 0;
   min-height: 100vh;
   background: var(--bg);
@@ -1570,29 +1593,29 @@ body.ddash-page {
   line-height: 1.5;
 }
 
-.ddash-page,
-.ddash-page * {
+.ddashbody ,
+.ddashbody * {
   box-sizing: border-box;
 }
 
-.ddash-page h1 {
+.ddashbody h1 {
   font-size: 30px;
   margin: 0 0 6px;
   line-height: 1.2;
   font-family: Georgia, "Times New Roman", serif;
 }
 
-.ddash-page h3 {
+.ddashbody h3 {
   font-size: 19px;
   margin: 2px 0 8px;
 }
 
-.ddash-page :focus-visible {
+.ddashbody :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.ddash-app {
+.ddashap {
   min-height: 100vh;
 }
 
@@ -1625,13 +1648,13 @@ body.ddash-page {
   color: var(--muted);
 }
 
-.ddash-nav {
+.ddashnaav  {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.ddash-nav a,
+.ddashnaav  a,
 .ddash-out {
   padding: 11px 16px;
   border-radius: 10px;
@@ -1641,18 +1664,18 @@ body.ddash-page {
   font-weight: 500;
 }
 
-.ddash-nav a:hover,
+.ddashnaav  a:hover,
 .ddash-out:hover {
   background: var(--bg);
 }
 
-.ddash-nav a.active {
+.ddashnaav  a.active {
   background: var(--sand);
   color: var(--green);
   font-weight: 700;
 }
 
-.ddash-main {
+.ddashmain {
   margin-left: 230px;
   min-width: 0;
   display: flex;
@@ -1672,7 +1695,7 @@ body.ddash-page {
   color: var(--ink);
 }
 
-.ddash-section {
+.ddashsection  {
   flex: 1;
   padding: 26px 30px 104px;
   max-width: 1100px;
@@ -1714,7 +1737,7 @@ body.ddash-page {
   margin-right: 10px;
 }
 
-.ddash-page button.ddash-btn {
+.ddashbody button.ddash-btn {
   display: inline-block;
   padding: 12px 18px;
   border: 0;
@@ -1726,7 +1749,7 @@ body.ddash-page {
   cursor: pointer;
 }
 
-.ddash-page button.ddash-btn:hover {
+.ddashbody button.ddash-btn:hover {
   opacity: 0.94;
 }
 
@@ -1734,8 +1757,8 @@ body.ddash-page {
   overflow-x: auto;
 }
 
-.ddash-page td select,
-.ddash-page td input {
+.ddashbody td select,
+.ddashbody td input {
   margin: 0;
   padding: 8px 10px;
   border: 1px solid var(--sand);
@@ -1745,7 +1768,7 @@ body.ddash-page {
   font: inherit;
 }
 
-.ddash-page td input {
+.ddashbody td input {
   width: 100%;
   min-width: 160px;
 }
@@ -1779,7 +1802,7 @@ body.ddash-page {
   font: inherit;
 }
 
-.ddash-page .days label {
+.ddashbody .days label {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1790,7 +1813,7 @@ body.ddash-page {
   cursor: pointer;
 }
 
-.ddash-page .days input {
+.ddashbody .days input {
   width: auto;
   margin: 0;
 }
@@ -1814,22 +1837,22 @@ body.ddash-page {
     display: none;
   }
 
-  .ddash-nav {
+  .ddashnaav  {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 6px;
   }
 
-  .ddash-main {
+  .ddashmain {
     margin-left: 0;
   }
 
   .ddash-header,
-  .ddash-section {
+  .ddashsection  {
     padding: 18px;
   }
 
-  .ddash-section {
+  .ddashsection  {
     padding-bottom: 108px;
   }
 }

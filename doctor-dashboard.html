@@ -6,26 +6,29 @@
     <title>Doctor Dashboard | Wellcare+</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="ddash-page" data-page="ddash" data-role="doctor">
-    <div class="ddash-app">
+  <body class="ddashbody" data-page="ddash" data-role="doctor">
+    <div class="ddashap">
       <aside class="ddash-aside">
         <div>
           <div class="ddash-logo">wellcare+</div>
           <p class="ddash-portal">DOCTOR PORTAL</p>
-          <nav class="ddash-nav">
+          <nav class="ddashnaav">
             <a href="doctor-dashboard.html" class="active">Doctor Dashboard</a>
           </nav>
-        </div>
+     </div>
+
         <a class="ddash-out" id="logout" href="login-page.html">Log out</a>
       </aside>
 
-      <main class="ddash-main">
+      <main class="ddashmain">
         <header class="ddash-header">
           <span>Doctor Dashboard</span>
           <b id="who"></b>
+        
         </header>
 
-        <section class="ddash-section">
+
+        <section class="ddashsection">
           <div class="ddash-top">
             <div>
               <h1>Doctor Dashboard</h1>
@@ -36,12 +39,12 @@
 
           <div class="ddash-grid">
             <div class="ddash-card ddash-stat">
-              <b id="sTotal">0</b>Appointments
+             <b id="sTotal">0</b>Appointments
             </div>
             <div class="ddash-card ddash-stat">
               <b id="sDone">0</b>Completed visits
             </div>
-            <div class="ddash-card ddash-stat">
+          <div class="ddash-card ddash-stat">
               <b id="sLeft">0</b>Patients remaining
             </div>
           </div>
@@ -58,14 +61,14 @@
                     <th>Time</th>
                     <th>Patient</th>
                     <th>Visit type</th>
-                    <th>Status</th>
+                     <th>Status</th>
                     <th>Notes</th>
                   </tr>
                 </thead>
                 <tbody id="rows"></tbody>
               </table>
             </div>
-          </div>
+        </div>
 
           <div class="ddash-card">
             <h3>Your availability</h3>
@@ -76,7 +79,7 @@
               <label><input type="checkbox" value="1" /> Mon</label>
               <label><input type="checkbox" value="2" /> Tue</label>
               <label><input type="checkbox" value="3" /> Wed</label>
-              <label><input type="checkbox" value="4" /> Thu</label>
+             <label><input type="checkbox" value="4" /> Thu</label>
               <label><input type="checkbox" value="5" /> Fri</label>
               <label><input type="checkbox" value="6" /> Sat</label>
               <label><input type="checkbox" value="0" /> Sun</label>
@@ -89,7 +92,7 @@
               <option value="pm">1:00 PM to 5:00 PM</option>
             </select>
 
-            <button type="button" class="ddash-btn" id="saveAv">
+             <button type="button" class="ddash-btn" id="saveAv">
               Save availability
             </button>
           </div>

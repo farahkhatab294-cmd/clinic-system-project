@@ -1,5 +1,5 @@
 // shared js (all pages)
-const $ = (s) => document.querySelector(s);
+const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
 const SLOTS = ["09:00", "10:00", "11:30", "14:00"], DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const STATUS = ["Pending", "Confirmed", "Arrived", "Completed", "No-show", "Cancelled"];
 const UP = ["Pending", "Confirmed", "Arrived"], DEAD = ["Cancelled", "No-show"];
@@ -27,11 +27,11 @@ const seed = () => ({
     md(5, "Dr. Youssef Hisham", "Neurology", 10, 65, "Room 110", [1, 2, 3, 4, 5], "Neurology specialist focused on brain and nervous system health."),
   ],
   pats: [
-    { id: 1, name: "Alex Morgan", email: "alex.morgan@email.com" },
-    { id: 2, name: "Mia Johnson", email: "mia.johnson@email.com" },
-    { id: 3, name: "Ethan Taylor", email: "ethan.taylor@email.com" },
-    { id: 4, name: "Daniel Lee", email: "daniel.lee@email.com" },
-    { id: 5, name: "Sophie Evans", email: "sophie.evans@email.com" },
+    { id: 1, name: "Karim Mahmoud", email: "karim.mahmoud@email.com" },
+    { id: 2, name: "Salma Hassan", email: "salma.hassan@email.com" },
+    { id: 3, name: "Mostafa Tarek", email: "mostafa.tarek@email.com" },
+    { id: 4, name: "Omar Adel", email: "omar.adel@email.com" },
+    { id: 5, name: "Menna Ibrahim", email: "menna.ibrahim@email.com" },
   ],
   appts: [
     { id: 1, pid: 1, did: 1, date: nextWeekday(1), time: "10:00", st: "Confirmed", type: "Consultation", note: "" },
@@ -53,16 +53,14 @@ db.next = Math.max(Number(db.next) || 1, ...db.docs.map((d) => (Number(d.id) || 
 const save = () => (localStorage.wc = JSON.stringify(db));
 save();
 
-const doc = (id) => db.docs.find((d) => d.id == id);
-const pat = (id) => db.pats.find((p) => p.id == id);
+const doc = (id) => db.docs.find((d) => d.id == id), pat = (id) => db.pats.find((p) => p.id == id);
 const pickDoc = () => doc(param("id")) || db.docs.find((x) => x.on) || db.docs[0];
 const docCard = (d) => `<div class="car"><h4>${esc(d.spec)}</h4><h2>${esc(d.name)}</h2><p>${d.exp} years of experience</p><button type="button" onclick="location.href='doctor-profile.html?id=${d.id}'">View profile</button></div>`;
 const statusOptions = (cur) => STATUS.map((s) => `<option ${s === cur ? "selected" : ""}>${s}</option>`).join("");
 const apRows = (list) => list.map((a) => `<tr><td>${esc(pat(a.pid)?.name)}</td><td>${esc(doc(a.did)?.name)}</td><td>${nice(a.date)}, ${t12(a.time)}</td><td><select data-st="${a.id}">${statusOptions(a.st)}</select></td></tr>`).join("") || '<tr><td colspan="4">No appointments.</td></tr>';
-const bindSt = (draw) => document.addEventListener("change", (e) => { const a = db.appts.find((x) => x.id == e.target.dataset.st); if (a) { a.st = e.target.value; save(); draw(); } });
+const onChange = (fn) => document.addEventListener("change", fn);
 
-const role = document.body.dataset.role;
-const allowed = !role || (db.me && db.me.role === role);
+const role = document.body.dataset.role, allowed = !role || (db.me && db.me.role === role);
 if (!allowed) location.replace("login-page.html");
 if (allowed && db.me && $("#who")) $("#who").textContent = db.me.name;
 if ($("#logout")) $("#logout").onclick = () => { db.me = null; save(); };
@@ -76,7 +74,7 @@ const pages = {
       const r = e.submitter.dataset.role, p = db.pats.find((x) => x.email === $("#email").value.trim());
       if (r === "patient" && !p) return ($("#err").textContent = "No patient account with that email. Please sign up.");
       const d0 = doc(1) || db.docs[0] || { id: 1, name: "Dr. Sarah Essam" };
-      db.me = r === "patient" ? { role: r, id: p.id, name: p.name } : r === "doctor" ? { role: r, id: d0.id, name: d0.name } : { role: r, id: 0, name: "Jamie Miller" };
+      db.me = r === "patient" ? { role: r, id: p.id, name: p.name } : r === "doctor" ? { role: r, id: d0.id, name: d0.name } : { role: r, id: 0, name: "Ali Maloul" };
       save(); location.href = r + "-dashboard.html";
     };
   },
@@ -148,7 +146,7 @@ const pages = {
       $("#bdoc").innerHTML = list.map((x) => `<option value="${x.id}" ${x.id === d.id ? "selected" : ""}>${esc(x.name)}</option>`).join("") || "<option>No doctors</option>";
       return list;
     };
-    document.addEventListener("change", (e) => {
+    onChange((e) => {
       const n = e.target;
       if (n.id === "bspec") { const list = fillDocs(); pick(list.find((x) => x.id === d.id) || list[0]); }
       else if (n.id === "bdoc") pick(doc(n.value));
@@ -174,7 +172,7 @@ const pages = {
         $("#" + id).innerHTML = mine.filter((a) => list.includes(a.st)).map(card).join("") || '<p class="muted">Nothing here yet.</p>';
     };
     document.addEventListener("click", (e) => {
-      const a = db.appts.find((x) => x.id == e.target.dataset.cancel);
+      const a = db.appts.find((x) => x.id == e.target.dataset?.cancel);
       if (a && confirm("Cancel this appointment? This frees the time slot.")) { a.st = "Cancelled"; save(); draw(); }
     });
     draw();
@@ -189,16 +187,16 @@ const pages = {
       $("#rows").innerHTML = list.map((a) => `<tr><td>${t12(a.time)}</td><td>${esc(pat(a.pid)?.name)}</td><td>${esc(a.type)}</td><td><select data-st="${a.id}">${statusOptions(a.st)}</select></td><td><input data-note="${a.id}" value="${esc(a.note)}" placeholder="Add notes" /></td></tr>`).join("") || '<tr><td colspan="5">No appointments on this day.</td></tr>';
     };
     $("#day").onchange = draw;
-    document.addEventListener("change", (e) => {
-      const a = db.appts.find((x) => x.id == (e.target.dataset.st || e.target.dataset.note));
+    onChange((e) => {
+      const ds = e.target.dataset || {}, a = db.appts.find((x) => x.id == (ds.st || ds.note));
       if (!a) return;
-      if (e.target.dataset.st) a.st = e.target.value; else a.note = e.target.value;
+      if (ds.st) a.st = e.target.value; else a.note = e.target.value;
       save(); draw();
     });
-    document.querySelectorAll(".days input").forEach((c) => (c.checked = (d.days || []).includes(+c.value)));
+    $$(".days input").forEach((c) => (c.checked = (d.days || []).includes(+c.value)));
     $("#hours").value = d.hours || "all";
     $("#saveAv").onclick = () => {
-      const picked = [...document.querySelectorAll(".days input:checked")].map((c) => +c.value);
+      const picked = $$(".days input:checked").map((c) => +c.value);
       if (!picked.length) return alert("Pick at least one working day.");
       d.days = picked; d.hours = $("#hours").value; save(); alert("Availability saved.");
     };
@@ -227,13 +225,15 @@ const pages = {
       editing = 0; e.target.reset(); $("#formTitle").textContent = "Add doctor"; save(); draw();
     };
     document.addEventListener("click", (e) => {
-      const t = e.target.dataset;
+      const t = e.target.closest("[data-edit],[data-del],[data-pedit],[data-pdel]")?.dataset;
+      if (!t) return;
       if (t.edit) { const d = doc(t.edit); editing = d.id; $("#dn").value = d.name; $("#ds").value = d.spec; $("#df").value = d.fee; $("#dOn").value = d.on; $("#formTitle").textContent = "Edit doctor"; $("#dn").focus(); }
       else if (t.del && confirm("Delete this doctor? Their appointments are removed too.")) { db.docs = db.docs.filter((d) => d.id != t.del); db.appts = db.appts.filter((a) => a.did != t.del); save(); draw(); }
       else if (t.pedit) { const p = pat(t.pedit); p.name = prompt("Patient name:", p.name) || p.name; p.email = prompt("Patient email:", p.email) || p.email; save(); draw(); }
       else if (t.pdel && confirm("Remove this patient? Their appointments are removed too.")) { db.pats = db.pats.filter((p) => p.id != t.pdel); db.appts = db.appts.filter((a) => a.pid != t.pdel); save(); draw(); }
     });
-    bindSt(draw); draw();
+    onChange((e) => { const a = db.appts.find((x) => x.id == e.target.dataset?.st); if (a) { a.st = e.target.value; save(); draw(); } });
+    draw();
   },
 };
 
